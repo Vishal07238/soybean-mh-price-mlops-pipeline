@@ -1,0 +1,26 @@
+# --- AWS and Infrastructure ---
+boto3==1.34.0         # Amazon SDK to talk to S3, Glue, and SageMaker
+botocore==1.34.0
+awscli                # For local AWS configuration
+
+# --- Data Processing ---
+pandas==2.1.0         # For data manipulation in local scripts
+numpy==1.26.0
+openpyxl              # For reading Excel files if needed
+requests==2.31.0      # To fetch data from the Agmarknet API
+
+# --- Machine Learning ---
+scikit-learn==1.3.0   # For data splitting and basic scaling
+xgboost==2.0.0        # Your primary prediction model
+mlflow==2.9.0         # To track model experiments on EC2
+matplotlib            # For plotting price trends and graphs
+seaborn               # For heatmaps and correlation charts
+
+# --- API and Web Serving ---
+fastapi               # To create the "Perfect Result" link/API
+uvicorn               # To run the FastAPI server
+pydantic              # For data validation in the API
+
+# --- Environment and Tools ---
+python-dotenv         # To manage S3 bucket names and keys securely
+pyyaml                # To read configuration files

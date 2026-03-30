@@ -1,0 +1,55 @@
+[2026-03-29T13:41:16.584+0000] {taskinstance.py:1956} INFO - Dependencies all met for dep_context=non-requeueable deps ti=<TaskInstance: soybean_extraction_ingestion.fetch_and_upload_to_raw manual__2026-03-29T13:41:12.784963+00:00 [queued]>
+[2026-03-29T13:41:16.597+0000] {taskinstance.py:1956} INFO - Dependencies all met for dep_context=requeueable deps ti=<TaskInstance: soybean_extraction_ingestion.fetch_and_upload_to_raw manual__2026-03-29T13:41:12.784963+00:00 [queued]>
+[2026-03-29T13:41:16.599+0000] {taskinstance.py:2170} INFO - Starting attempt 1 of 2
+[2026-03-29T13:41:16.618+0000] {taskinstance.py:2191} INFO - Executing <Task(PythonOperator): fetch_and_upload_to_raw> on 2026-03-29 13:41:12.784963+00:00
+[2026-03-29T13:41:16.630+0000] {standard_task_runner.py:60} INFO - Started process 407 to run task
+[2026-03-29T13:41:16.635+0000] {standard_task_runner.py:87} INFO - Running: ['***', 'tasks', 'run', 'soybean_extraction_ingestion', 'fetch_and_upload_to_raw', 'manual__2026-03-29T13:41:12.784963+00:00', '--job-id', '39', '--raw', '--subdir', 'DAGS_FOLDER/test_soybean_***.py', '--cfg-path', '/tmp/tmpb5u_vwh1']
+[2026-03-29T13:41:16.638+0000] {standard_task_runner.py:88} INFO - Job 39: Subtask fetch_and_upload_to_raw
+[2026-03-29T13:41:16.726+0000] {task_command.py:423} INFO - Running <TaskInstance: soybean_extraction_ingestion.fetch_and_upload_to_raw manual__2026-03-29T13:41:12.784963+00:00 [running]> on host aaa47df26f93
+[2026-03-29T13:41:16.847+0000] {taskinstance.py:2480} INFO - Exporting env vars: AIRFLOW_CTX_DAG_OWNER='vishal' AIRFLOW_CTX_DAG_ID='soybean_extraction_ingestion' AIRFLOW_CTX_TASK_ID='fetch_and_upload_to_raw' AIRFLOW_CTX_EXECUTION_DATE='2026-03-29T13:41:12.784963+00:00' AIRFLOW_CTX_TRY_NUMBER='1' AIRFLOW_CTX_DAG_RUN_ID='manual__2026-03-29T13:41:12.784963+00:00'
+[2026-03-29T13:41:16.850+0000] {logging_mixin.py:188} INFO - Fetching data for: 14/03/2026
+[2026-03-29T13:42:13.914+0000] {connectionpool.py:824} WARNING - Retrying (Retry(total=4, connect=None, read=None, redirect=None, status=None)) after connection broken by 'ReadTimeoutError("HTTPSConnectionPool(host='api.data.gov.in', port=443): Read timed out. (read timeout=60)")': /resource/35985678-0d79-46b4-9ed6-6f13308a1d24?api-key=579b464db66ec23bdd0000018d21ff75406245527c16718d0e8340f7&format=json&limit=1000&filters%5BState%5D=Maharashtra&filters%5BCommodity%5D=Soyabean&filters%5BArrival_Date%5D=14%2F03%2F2026
+[2026-03-29T13:42:15.252+0000] {logging_mixin.py:188} INFO - Records received for 14/03/2026: 47
+[2026-03-29T13:42:16.254+0000] {logging_mixin.py:188} INFO - Fetching data for: 15/03/2026
+[2026-03-29T13:42:16.510+0000] {logging_mixin.py:188} INFO - Records received for 15/03/2026: 6
+[2026-03-29T13:42:17.513+0000] {logging_mixin.py:188} INFO - Fetching data for: 16/03/2026
+[2026-03-29T13:42:17.846+0000] {logging_mixin.py:188} INFO - Records received for 16/03/2026: 74
+[2026-03-29T13:42:18.849+0000] {logging_mixin.py:188} INFO - Fetching data for: 17/03/2026
+[2026-03-29T13:43:14.333+0000] {connectionpool.py:824} WARNING - Retrying (Retry(total=4, connect=None, read=None, redirect=None, status=None)) after connection broken by 'ReadTimeoutError("HTTPSConnectionPool(host='api.data.gov.in', port=443): Read timed out. (read timeout=60)")': /resource/35985678-0d79-46b4-9ed6-6f13308a1d24?api-key=579b464db66ec23bdd0000018d21ff75406245527c16718d0e8340f7&format=json&limit=1000&filters%5BState%5D=Maharashtra&filters%5BCommodity%5D=Soyabean&filters%5BArrival_Date%5D=17%2F03%2F2026
+[2026-03-29T13:43:14.937+0000] {logging_mixin.py:188} INFO - Records received for 17/03/2026: 72
+[2026-03-29T13:43:15.941+0000] {logging_mixin.py:188} INFO - Fetching data for: 18/03/2026
+[2026-03-29T13:44:11.311+0000] {connectionpool.py:824} WARNING - Retrying (Retry(total=4, connect=None, read=None, redirect=None, status=None)) after connection broken by 'ReadTimeoutError("HTTPSConnectionPool(host='api.data.gov.in', port=443): Read timed out. (read timeout=60)")': /resource/35985678-0d79-46b4-9ed6-6f13308a1d24?api-key=579b464db66ec23bdd0000018d21ff75406245527c16718d0e8340f7&format=json&limit=1000&filters%5BState%5D=Maharashtra&filters%5BCommodity%5D=Soyabean&filters%5BArrival_Date%5D=18%2F03%2F2026
+[2026-03-29T13:44:12.332+0000] {logging_mixin.py:188} INFO - Records received for 18/03/2026: 38
+[2026-03-29T13:44:13.335+0000] {logging_mixin.py:188} INFO - Fetching data for: 19/03/2026
+[2026-03-29T13:45:08.794+0000] {connectionpool.py:824} WARNING - Retrying (Retry(total=4, connect=None, read=None, redirect=None, status=None)) after connection broken by 'ReadTimeoutError("HTTPSConnectionPool(host='api.data.gov.in', port=443): Read timed out. (read timeout=60)")': /resource/35985678-0d79-46b4-9ed6-6f13308a1d24?api-key=579b464db66ec23bdd0000018d21ff75406245527c16718d0e8340f7&format=json&limit=1000&filters%5BState%5D=Maharashtra&filters%5BCommodity%5D=Soyabean&filters%5BArrival_Date%5D=19%2F03%2F2026
+[2026-03-29T13:45:09.618+0000] {logging_mixin.py:188} INFO - Records received for 19/03/2026: 21
+[2026-03-29T13:45:10.620+0000] {logging_mixin.py:188} INFO - Fetching data for: 20/03/2026
+[2026-03-29T13:46:06.030+0000] {connectionpool.py:824} WARNING - Retrying (Retry(total=4, connect=None, read=None, redirect=None, status=None)) after connection broken by 'ReadTimeoutError("HTTPSConnectionPool(host='api.data.gov.in', port=443): Read timed out. (read timeout=60)")': /resource/35985678-0d79-46b4-9ed6-6f13308a1d24?api-key=579b464db66ec23bdd0000018d21ff75406245527c16718d0e8340f7&format=json&limit=1000&filters%5BState%5D=Maharashtra&filters%5BCommodity%5D=Soyabean&filters%5BArrival_Date%5D=20%2F03%2F2026
+[2026-03-29T13:47:03.603+0000] {connectionpool.py:824} WARNING - Retrying (Retry(total=3, connect=None, read=None, redirect=None, status=None)) after connection broken by 'ReadTimeoutError("HTTPSConnectionPool(host='api.data.gov.in', port=443): Read timed out. (read timeout=60)")': /resource/35985678-0d79-46b4-9ed6-6f13308a1d24?api-key=579b464db66ec23bdd0000018d21ff75406245527c16718d0e8340f7&format=json&limit=1000&filters%5BState%5D=Maharashtra&filters%5BCommodity%5D=Soyabean&filters%5BArrival_Date%5D=20%2F03%2F2026
+[2026-03-29T13:47:04.574+0000] {logging_mixin.py:188} INFO - Records received for 20/03/2026: 48
+[2026-03-29T13:47:05.576+0000] {logging_mixin.py:188} INFO - Fetching data for: 21/03/2026
+[2026-03-29T13:47:05.844+0000] {logging_mixin.py:188} INFO - Records received for 21/03/2026: 11
+[2026-03-29T13:47:06.847+0000] {logging_mixin.py:188} INFO - Fetching data for: 22/03/2026
+[2026-03-29T13:47:07.103+0000] {logging_mixin.py:188} INFO - Records received for 22/03/2026: 4
+[2026-03-29T13:47:08.109+0000] {logging_mixin.py:188} INFO - Fetching data for: 23/03/2026
+[2026-03-29T13:47:08.724+0000] {logging_mixin.py:188} INFO - Records received for 23/03/2026: 73
+[2026-03-29T13:47:09.728+0000] {logging_mixin.py:188} INFO - Fetching data for: 24/03/2026
+[2026-03-29T13:47:10.001+0000] {logging_mixin.py:188} INFO - Records received for 24/03/2026: 79
+[2026-03-29T13:47:11.009+0000] {logging_mixin.py:188} INFO - Fetching data for: 25/03/2026
+[2026-03-29T13:47:11.276+0000] {logging_mixin.py:188} INFO - Records received for 25/03/2026: 56
+[2026-03-29T13:47:12.279+0000] {logging_mixin.py:188} INFO - Fetching data for: 26/03/2026
+[2026-03-29T13:47:12.565+0000] {logging_mixin.py:188} INFO - Records received for 26/03/2026: 3
+[2026-03-29T13:47:13.571+0000] {logging_mixin.py:188} INFO - Fetching data for: 27/03/2026
+[2026-03-29T13:47:13.842+0000] {logging_mixin.py:188} INFO - Records received for 27/03/2026: 50
+[2026-03-29T13:47:14.844+0000] {logging_mixin.py:188} INFO - Fetching data for: 28/03/2026
+[2026-03-29T13:47:15.099+0000] {logging_mixin.py:188} INFO - Records received for 28/03/2026: 26
+[2026-03-29T13:47:16.102+0000] {logging_mixin.py:188} INFO - Fetching data for: 29/03/2026
+[2026-03-29T13:47:16.379+0000] {logging_mixin.py:188} INFO - Records received for 29/03/2026: 0
+[2026-03-29T13:47:17.403+0000] {logging_mixin.py:188} INFO - Total records collected: 608
+[2026-03-29T13:47:17.441+0000] {base.py:83} INFO - Using connection ID 'aws_default' for task execution.
+[2026-03-29T13:47:17.442+0000] {connection_wrapper.py:378} INFO - AWS Connection (conn_id='aws_default', conn_type='aws') credentials retrieved from login and password.
+[2026-03-29T13:47:18.998+0000] {logging_mixin.py:188} INFO - Successfully ingested to S3: raw/crop=SOYABEAN/state=MAHARASHTRA/historical_data/soybean_maharashtra_last_15_days_20260329.csv
+[2026-03-29T13:47:19.001+0000] {python.py:201} INFO - Done. Returned value was: None
+[2026-03-29T13:47:19.010+0000] {taskinstance.py:1138} INFO - Marking task as SUCCESS. dag_id=soybean_extraction_ingestion, task_id=fetch_and_upload_to_raw, execution_date=20260329T134112, start_date=20260329T134116, end_date=20260329T134719
+[2026-03-29T13:47:19.046+0000] {local_task_job_runner.py:234} INFO - Task exited with return code 0
+[2026-03-29T13:47:19.060+0000] {taskinstance.py:3280} INFO - 0 downstream tasks scheduled from follow-on schedule check

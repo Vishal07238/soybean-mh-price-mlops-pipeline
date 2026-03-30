@@ -1,0 +1,617 @@
+[2026-03-29T12:58:44.008+0000] {processor.py:161} INFO - Started process (PID=60) to work on /opt/airflow/dags/test_soybean_airflow.py
+[2026-03-29T12:58:44.010+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/test_soybean_airflow.py for tasks to queue
+[2026-03-29T12:58:44.014+0000] {logging_mixin.py:188} INFO - [2026-03-29T12:58:44.013+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/test_soybean_airflow.py
+[2026-03-29T12:58:44.081+0000] {processor.py:840} INFO - DAG(s) '01_test_connection_dag' retrieved from /opt/airflow/dags/test_soybean_airflow.py
+[2026-03-29T12:58:44.467+0000] {logging_mixin.py:188} INFO - [2026-03-29T12:58:44.466+0000] {override.py:1769} INFO - Created Permission View: can delete on DAG:01_test_connection_dag
+[2026-03-29T12:58:44.487+0000] {logging_mixin.py:188} INFO - [2026-03-29T12:58:44.487+0000] {override.py:1769} INFO - Created Permission View: can edit on DAG:01_test_connection_dag
+[2026-03-29T12:58:44.503+0000] {logging_mixin.py:188} INFO - [2026-03-29T12:58:44.503+0000] {override.py:1769} INFO - Created Permission View: can read on DAG:01_test_connection_dag
+[2026-03-29T12:58:44.505+0000] {logging_mixin.py:188} INFO - [2026-03-29T12:58:44.505+0000] {dag.py:3036} INFO - Sync 1 DAGs
+[2026-03-29T12:58:44.518+0000] {logging_mixin.py:188} INFO - [2026-03-29T12:58:44.517+0000] {dag.py:3058} INFO - Creating ORM DAG for 01_test_connection_dag
+[2026-03-29T12:58:44.519+0000] {logging_mixin.py:188} INFO - [2026-03-29T12:58:44.519+0000] {dag.py:3823} INFO - Setting next_dagrun for 01_test_connection_dag to None, run_after=None
+[2026-03-29T12:58:44.551+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/test_soybean_airflow.py took 0.561 seconds
+[2026-03-29T12:59:14.859+0000] {processor.py:161} INFO - Started process (PID=117) to work on /opt/airflow/dags/test_soybean_airflow.py
+[2026-03-29T12:59:14.860+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/test_soybean_airflow.py for tasks to queue
+[2026-03-29T12:59:14.862+0000] {logging_mixin.py:188} INFO - [2026-03-29T12:59:14.862+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/test_soybean_airflow.py
+[2026-03-29T12:59:14.889+0000] {processor.py:840} INFO - DAG(s) '01_test_connection_dag' retrieved from /opt/airflow/dags/test_soybean_airflow.py
+[2026-03-29T12:59:14.911+0000] {logging_mixin.py:188} INFO - [2026-03-29T12:59:14.910+0000] {dag.py:3036} INFO - Sync 1 DAGs
+[2026-03-29T12:59:14.927+0000] {logging_mixin.py:188} INFO - [2026-03-29T12:59:14.927+0000] {dag.py:3823} INFO - Setting next_dagrun for 01_test_connection_dag to None, run_after=None
+[2026-03-29T12:59:14.950+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/test_soybean_airflow.py took 0.094 seconds
+[2026-03-29T12:59:45.421+0000] {processor.py:161} INFO - Started process (PID=172) to work on /opt/airflow/dags/test_soybean_airflow.py
+[2026-03-29T12:59:45.427+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/test_soybean_airflow.py for tasks to queue
+[2026-03-29T12:59:45.430+0000] {logging_mixin.py:188} INFO - [2026-03-29T12:59:45.430+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/test_soybean_airflow.py
+[2026-03-29T12:59:45.483+0000] {processor.py:840} INFO - DAG(s) '01_test_connection_dag' retrieved from /opt/airflow/dags/test_soybean_airflow.py
+[2026-03-29T12:59:45.530+0000] {logging_mixin.py:188} INFO - [2026-03-29T12:59:45.529+0000] {dag.py:3036} INFO - Sync 1 DAGs
+[2026-03-29T12:59:45.584+0000] {logging_mixin.py:188} INFO - [2026-03-29T12:59:45.584+0000] {dag.py:3823} INFO - Setting next_dagrun for 01_test_connection_dag to None, run_after=None
+[2026-03-29T12:59:45.645+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/test_soybean_airflow.py took 0.230 seconds
+[2026-03-29T13:18:47.800+0000] {processor.py:161} INFO - Started process (PID=59) to work on /opt/airflow/dags/test_soybean_airflow.py
+[2026-03-29T13:18:47.802+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/test_soybean_airflow.py for tasks to queue
+[2026-03-29T13:18:47.806+0000] {logging_mixin.py:188} INFO - [2026-03-29T13:18:47.805+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/test_soybean_airflow.py
+[2026-03-29T13:18:47.865+0000] {processor.py:840} INFO - DAG(s) '01_test_connection_dag' retrieved from /opt/airflow/dags/test_soybean_airflow.py
+[2026-03-29T13:18:47.927+0000] {logging_mixin.py:188} INFO - [2026-03-29T13:18:47.927+0000] {dag.py:3036} INFO - Sync 1 DAGs
+[2026-03-29T13:18:47.940+0000] {logging_mixin.py:188} INFO - [2026-03-29T13:18:47.940+0000] {dag.py:3823} INFO - Setting next_dagrun for 01_test_connection_dag to None, run_after=None
+[2026-03-29T13:18:47.977+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/test_soybean_airflow.py took 0.180 seconds
+[2026-03-29T13:19:48.850+0000] {processor.py:161} INFO - Started process (PID=54) to work on /opt/airflow/dags/test_soybean_airflow.py
+[2026-03-29T13:19:48.852+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/test_soybean_airflow.py for tasks to queue
+[2026-03-29T13:19:48.855+0000] {logging_mixin.py:188} INFO - [2026-03-29T13:19:48.854+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/test_soybean_airflow.py
+[2026-03-29T13:19:48.888+0000] {processor.py:840} INFO - DAG(s) '01_test_connection_dag' retrieved from /opt/airflow/dags/test_soybean_airflow.py
+[2026-03-29T13:19:49.182+0000] {logging_mixin.py:188} INFO - [2026-03-29T13:19:49.181+0000] {dag.py:3036} INFO - Sync 1 DAGs
+[2026-03-29T13:19:49.195+0000] {logging_mixin.py:188} INFO - [2026-03-29T13:19:49.195+0000] {dag.py:3823} INFO - Setting next_dagrun for 01_test_connection_dag to None, run_after=None
+[2026-03-29T13:19:49.222+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/test_soybean_airflow.py took 0.377 seconds
+[2026-03-29T13:20:19.352+0000] {processor.py:161} INFO - Started process (PID=117) to work on /opt/airflow/dags/test_soybean_airflow.py
+[2026-03-29T13:20:19.354+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/test_soybean_airflow.py for tasks to queue
+[2026-03-29T13:20:19.362+0000] {logging_mixin.py:188} INFO - [2026-03-29T13:20:19.360+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/test_soybean_airflow.py
+[2026-03-29T13:20:19.422+0000] {processor.py:840} INFO - DAG(s) '01_test_connection_dag' retrieved from /opt/airflow/dags/test_soybean_airflow.py
+[2026-03-29T13:20:19.518+0000] {logging_mixin.py:188} INFO - [2026-03-29T13:20:19.517+0000] {dag.py:3036} INFO - Sync 1 DAGs
+[2026-03-29T13:20:19.596+0000] {logging_mixin.py:188} INFO - [2026-03-29T13:20:19.596+0000] {dag.py:3823} INFO - Setting next_dagrun for 01_test_connection_dag to None, run_after=None
+[2026-03-29T13:20:19.652+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/test_soybean_airflow.py took 0.309 seconds
+[2026-03-29T13:20:50.007+0000] {processor.py:161} INFO - Started process (PID=173) to work on /opt/airflow/dags/test_soybean_airflow.py
+[2026-03-29T13:20:50.009+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/test_soybean_airflow.py for tasks to queue
+[2026-03-29T13:20:50.012+0000] {logging_mixin.py:188} INFO - [2026-03-29T13:20:50.012+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/test_soybean_airflow.py
+[2026-03-29T13:20:50.057+0000] {processor.py:840} INFO - DAG(s) '01_test_connection_dag' retrieved from /opt/airflow/dags/test_soybean_airflow.py
+[2026-03-29T13:20:50.091+0000] {logging_mixin.py:188} INFO - [2026-03-29T13:20:50.091+0000] {dag.py:3036} INFO - Sync 1 DAGs
+[2026-03-29T13:20:50.111+0000] {logging_mixin.py:188} INFO - [2026-03-29T13:20:50.111+0000] {dag.py:3823} INFO - Setting next_dagrun for 01_test_connection_dag to None, run_after=None
+[2026-03-29T13:20:50.152+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/test_soybean_airflow.py took 0.150 seconds
+[2026-03-29T13:21:20.352+0000] {processor.py:161} INFO - Started process (PID=229) to work on /opt/airflow/dags/test_soybean_airflow.py
+[2026-03-29T13:21:20.353+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/test_soybean_airflow.py for tasks to queue
+[2026-03-29T13:21:20.356+0000] {logging_mixin.py:188} INFO - [2026-03-29T13:21:20.355+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/test_soybean_airflow.py
+[2026-03-29T13:21:20.376+0000] {processor.py:840} INFO - DAG(s) '01_test_connection_dag' retrieved from /opt/airflow/dags/test_soybean_airflow.py
+[2026-03-29T13:21:20.418+0000] {logging_mixin.py:188} INFO - [2026-03-29T13:21:20.417+0000] {dag.py:3036} INFO - Sync 1 DAGs
+[2026-03-29T13:21:20.445+0000] {logging_mixin.py:188} INFO - [2026-03-29T13:21:20.444+0000] {dag.py:3823} INFO - Setting next_dagrun for 01_test_connection_dag to None, run_after=None
+[2026-03-29T13:21:20.474+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/test_soybean_airflow.py took 0.127 seconds
+[2026-03-29T13:21:50.537+0000] {processor.py:161} INFO - Started process (PID=285) to work on /opt/airflow/dags/test_soybean_airflow.py
+[2026-03-29T13:21:50.539+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/test_soybean_airflow.py for tasks to queue
+[2026-03-29T13:21:50.542+0000] {logging_mixin.py:188} INFO - [2026-03-29T13:21:50.541+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/test_soybean_airflow.py
+[2026-03-29T13:21:50.568+0000] {processor.py:840} INFO - DAG(s) '01_test_connection_dag' retrieved from /opt/airflow/dags/test_soybean_airflow.py
+[2026-03-29T13:21:50.592+0000] {logging_mixin.py:188} INFO - [2026-03-29T13:21:50.591+0000] {dag.py:3036} INFO - Sync 1 DAGs
+[2026-03-29T13:21:50.605+0000] {logging_mixin.py:188} INFO - [2026-03-29T13:21:50.605+0000] {dag.py:3823} INFO - Setting next_dagrun for 01_test_connection_dag to None, run_after=None
+[2026-03-29T13:21:50.638+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/test_soybean_airflow.py took 0.105 seconds
+[2026-03-29T13:22:20.879+0000] {processor.py:161} INFO - Started process (PID=341) to work on /opt/airflow/dags/test_soybean_airflow.py
+[2026-03-29T13:22:20.881+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/test_soybean_airflow.py for tasks to queue
+[2026-03-29T13:22:20.882+0000] {logging_mixin.py:188} INFO - [2026-03-29T13:22:20.882+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/test_soybean_airflow.py
+[2026-03-29T13:22:20.908+0000] {processor.py:840} INFO - DAG(s) '01_test_connection_dag' retrieved from /opt/airflow/dags/test_soybean_airflow.py
+[2026-03-29T13:22:20.929+0000] {logging_mixin.py:188} INFO - [2026-03-29T13:22:20.929+0000] {dag.py:3036} INFO - Sync 1 DAGs
+[2026-03-29T13:22:20.942+0000] {logging_mixin.py:188} INFO - [2026-03-29T13:22:20.941+0000] {dag.py:3823} INFO - Setting next_dagrun for 01_test_connection_dag to None, run_after=None
+[2026-03-29T13:22:20.970+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/test_soybean_airflow.py took 0.094 seconds
+[2026-03-29T13:22:51.122+0000] {processor.py:161} INFO - Started process (PID=397) to work on /opt/airflow/dags/test_soybean_airflow.py
+[2026-03-29T13:22:51.123+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/test_soybean_airflow.py for tasks to queue
+[2026-03-29T13:22:51.126+0000] {logging_mixin.py:188} INFO - [2026-03-29T13:22:51.125+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/test_soybean_airflow.py
+[2026-03-29T13:22:51.152+0000] {processor.py:840} INFO - DAG(s) '01_test_connection_dag' retrieved from /opt/airflow/dags/test_soybean_airflow.py
+[2026-03-29T13:22:51.171+0000] {logging_mixin.py:188} INFO - [2026-03-29T13:22:51.171+0000] {dag.py:3036} INFO - Sync 1 DAGs
+[2026-03-29T13:22:51.182+0000] {logging_mixin.py:188} INFO - [2026-03-29T13:22:51.182+0000] {dag.py:3823} INFO - Setting next_dagrun for 01_test_connection_dag to None, run_after=None
+[2026-03-29T13:22:51.205+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/test_soybean_airflow.py took 0.086 seconds
+[2026-03-29T13:23:21.413+0000] {processor.py:161} INFO - Started process (PID=453) to work on /opt/airflow/dags/test_soybean_airflow.py
+[2026-03-29T13:23:21.414+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/test_soybean_airflow.py for tasks to queue
+[2026-03-29T13:23:21.417+0000] {logging_mixin.py:188} INFO - [2026-03-29T13:23:21.416+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/test_soybean_airflow.py
+[2026-03-29T13:23:21.430+0000] {processor.py:840} INFO - DAG(s) '01_test_connection_dag' retrieved from /opt/airflow/dags/test_soybean_airflow.py
+[2026-03-29T13:23:21.448+0000] {logging_mixin.py:188} INFO - [2026-03-29T13:23:21.448+0000] {dag.py:3036} INFO - Sync 1 DAGs
+[2026-03-29T13:23:21.461+0000] {logging_mixin.py:188} INFO - [2026-03-29T13:23:21.461+0000] {dag.py:3823} INFO - Setting next_dagrun for 01_test_connection_dag to None, run_after=None
+[2026-03-29T13:23:21.488+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/test_soybean_airflow.py took 0.078 seconds
+[2026-03-29T13:23:52.154+0000] {processor.py:161} INFO - Started process (PID=509) to work on /opt/airflow/dags/test_soybean_airflow.py
+[2026-03-29T13:23:52.157+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/test_soybean_airflow.py for tasks to queue
+[2026-03-29T13:23:52.161+0000] {logging_mixin.py:188} INFO - [2026-03-29T13:23:52.161+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/test_soybean_airflow.py
+[2026-03-29T13:23:52.212+0000] {processor.py:840} INFO - DAG(s) '01_test_connection_dag' retrieved from /opt/airflow/dags/test_soybean_airflow.py
+[2026-03-29T13:23:52.245+0000] {logging_mixin.py:188} INFO - [2026-03-29T13:23:52.244+0000] {dag.py:3036} INFO - Sync 1 DAGs
+[2026-03-29T13:23:52.263+0000] {logging_mixin.py:188} INFO - [2026-03-29T13:23:52.263+0000] {dag.py:3823} INFO - Setting next_dagrun for 01_test_connection_dag to None, run_after=None
+[2026-03-29T13:23:52.297+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/test_soybean_airflow.py took 0.150 seconds
+[2026-03-29T13:24:22.873+0000] {processor.py:161} INFO - Started process (PID=565) to work on /opt/airflow/dags/test_soybean_airflow.py
+[2026-03-29T13:24:22.876+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/test_soybean_airflow.py for tasks to queue
+[2026-03-29T13:24:22.881+0000] {logging_mixin.py:188} INFO - [2026-03-29T13:24:22.880+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/test_soybean_airflow.py
+[2026-03-29T13:24:22.936+0000] {processor.py:840} INFO - DAG(s) '01_test_connection_dag' retrieved from /opt/airflow/dags/test_soybean_airflow.py
+[2026-03-29T13:24:22.980+0000] {logging_mixin.py:188} INFO - [2026-03-29T13:24:22.980+0000] {dag.py:3036} INFO - Sync 1 DAGs
+[2026-03-29T13:24:22.999+0000] {logging_mixin.py:188} INFO - [2026-03-29T13:24:22.999+0000] {dag.py:3823} INFO - Setting next_dagrun for 01_test_connection_dag to None, run_after=None
+[2026-03-29T13:24:23.037+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/test_soybean_airflow.py took 0.171 seconds
+[2026-03-29T13:24:53.507+0000] {processor.py:161} INFO - Started process (PID=622) to work on /opt/airflow/dags/test_soybean_airflow.py
+[2026-03-29T13:24:53.509+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/test_soybean_airflow.py for tasks to queue
+[2026-03-29T13:24:53.514+0000] {logging_mixin.py:188} INFO - [2026-03-29T13:24:53.514+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/test_soybean_airflow.py
+[2026-03-29T13:24:53.543+0000] {processor.py:840} INFO - DAG(s) '01_test_connection_dag' retrieved from /opt/airflow/dags/test_soybean_airflow.py
+[2026-03-29T13:24:53.604+0000] {logging_mixin.py:188} INFO - [2026-03-29T13:24:53.604+0000] {dag.py:3036} INFO - Sync 1 DAGs
+[2026-03-29T13:24:53.651+0000] {logging_mixin.py:188} INFO - [2026-03-29T13:24:53.651+0000] {dag.py:3823} INFO - Setting next_dagrun for 01_test_connection_dag to None, run_after=None
+[2026-03-29T13:24:53.698+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/test_soybean_airflow.py took 0.196 seconds
+[2026-03-29T13:25:23.831+0000] {processor.py:161} INFO - Started process (PID=679) to work on /opt/airflow/dags/test_soybean_airflow.py
+[2026-03-29T13:25:23.834+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/test_soybean_airflow.py for tasks to queue
+[2026-03-29T13:25:23.839+0000] {logging_mixin.py:188} INFO - [2026-03-29T13:25:23.838+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/test_soybean_airflow.py
+[2026-03-29T13:25:23.887+0000] {processor.py:840} INFO - DAG(s) '01_test_connection_dag' retrieved from /opt/airflow/dags/test_soybean_airflow.py
+[2026-03-29T13:25:23.920+0000] {logging_mixin.py:188} INFO - [2026-03-29T13:25:23.919+0000] {dag.py:3036} INFO - Sync 1 DAGs
+[2026-03-29T13:25:23.941+0000] {logging_mixin.py:188} INFO - [2026-03-29T13:25:23.940+0000] {dag.py:3823} INFO - Setting next_dagrun for 01_test_connection_dag to None, run_after=None
+[2026-03-29T13:25:23.983+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/test_soybean_airflow.py took 0.159 seconds
+[2026-03-29T13:25:54.482+0000] {processor.py:161} INFO - Started process (PID=741) to work on /opt/airflow/dags/test_soybean_airflow.py
+[2026-03-29T13:25:54.484+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/test_soybean_airflow.py for tasks to queue
+[2026-03-29T13:25:54.487+0000] {logging_mixin.py:188} INFO - [2026-03-29T13:25:54.486+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/test_soybean_airflow.py
+[2026-03-29T13:25:54.535+0000] {processor.py:840} INFO - DAG(s) '01_test_connection_dag' retrieved from /opt/airflow/dags/test_soybean_airflow.py
+[2026-03-29T13:25:54.568+0000] {logging_mixin.py:188} INFO - [2026-03-29T13:25:54.568+0000] {dag.py:3036} INFO - Sync 1 DAGs
+[2026-03-29T13:25:54.585+0000] {logging_mixin.py:188} INFO - [2026-03-29T13:25:54.585+0000] {dag.py:3823} INFO - Setting next_dagrun for 01_test_connection_dag to None, run_after=None
+[2026-03-29T13:25:54.620+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/test_soybean_airflow.py took 0.143 seconds
+[2026-03-29T13:26:24.831+0000] {processor.py:161} INFO - Started process (PID=797) to work on /opt/airflow/dags/test_soybean_airflow.py
+[2026-03-29T13:26:24.833+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/test_soybean_airflow.py for tasks to queue
+[2026-03-29T13:26:24.837+0000] {logging_mixin.py:188} INFO - [2026-03-29T13:26:24.836+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/test_soybean_airflow.py
+[2026-03-29T13:26:24.870+0000] {processor.py:840} INFO - DAG(s) '01_test_connection_dag' retrieved from /opt/airflow/dags/test_soybean_airflow.py
+[2026-03-29T13:26:24.902+0000] {logging_mixin.py:188} INFO - [2026-03-29T13:26:24.901+0000] {dag.py:3036} INFO - Sync 1 DAGs
+[2026-03-29T13:26:24.919+0000] {logging_mixin.py:188} INFO - [2026-03-29T13:26:24.919+0000] {dag.py:3823} INFO - Setting next_dagrun for 01_test_connection_dag to None, run_after=None
+[2026-03-29T13:26:24.953+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/test_soybean_airflow.py took 0.127 seconds
+[2026-03-29T13:26:55.052+0000] {processor.py:161} INFO - Started process (PID=853) to work on /opt/airflow/dags/test_soybean_airflow.py
+[2026-03-29T13:26:55.055+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/test_soybean_airflow.py for tasks to queue
+[2026-03-29T13:26:55.058+0000] {logging_mixin.py:188} INFO - [2026-03-29T13:26:55.057+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/test_soybean_airflow.py
+[2026-03-29T13:26:55.088+0000] {processor.py:840} INFO - DAG(s) '01_test_connection_dag' retrieved from /opt/airflow/dags/test_soybean_airflow.py
+[2026-03-29T13:26:55.121+0000] {logging_mixin.py:188} INFO - [2026-03-29T13:26:55.120+0000] {dag.py:3036} INFO - Sync 1 DAGs
+[2026-03-29T13:26:55.143+0000] {logging_mixin.py:188} INFO - [2026-03-29T13:26:55.143+0000] {dag.py:3823} INFO - Setting next_dagrun for 01_test_connection_dag to None, run_after=None
+[2026-03-29T13:26:55.186+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/test_soybean_airflow.py took 0.140 seconds
+[2026-03-29T13:27:25.714+0000] {processor.py:161} INFO - Started process (PID=909) to work on /opt/airflow/dags/test_soybean_airflow.py
+[2026-03-29T13:27:25.716+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/test_soybean_airflow.py for tasks to queue
+[2026-03-29T13:27:25.721+0000] {logging_mixin.py:188} INFO - [2026-03-29T13:27:25.720+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/test_soybean_airflow.py
+[2026-03-29T13:27:25.753+0000] {processor.py:840} INFO - DAG(s) '01_test_connection_dag' retrieved from /opt/airflow/dags/test_soybean_airflow.py
+[2026-03-29T13:27:25.785+0000] {logging_mixin.py:188} INFO - [2026-03-29T13:27:25.785+0000] {dag.py:3036} INFO - Sync 1 DAGs
+[2026-03-29T13:27:25.805+0000] {logging_mixin.py:188} INFO - [2026-03-29T13:27:25.804+0000] {dag.py:3823} INFO - Setting next_dagrun for 01_test_connection_dag to None, run_after=None
+[2026-03-29T13:27:25.838+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/test_soybean_airflow.py took 0.130 seconds
+[2026-03-29T13:27:56.282+0000] {processor.py:161} INFO - Started process (PID=965) to work on /opt/airflow/dags/test_soybean_airflow.py
+[2026-03-29T13:27:56.284+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/test_soybean_airflow.py for tasks to queue
+[2026-03-29T13:27:56.289+0000] {logging_mixin.py:188} INFO - [2026-03-29T13:27:56.288+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/test_soybean_airflow.py
+[2026-03-29T13:27:56.324+0000] {processor.py:840} INFO - DAG(s) '01_test_connection_dag' retrieved from /opt/airflow/dags/test_soybean_airflow.py
+[2026-03-29T13:27:56.358+0000] {logging_mixin.py:188} INFO - [2026-03-29T13:27:56.358+0000] {dag.py:3036} INFO - Sync 1 DAGs
+[2026-03-29T13:27:56.378+0000] {logging_mixin.py:188} INFO - [2026-03-29T13:27:56.378+0000] {dag.py:3823} INFO - Setting next_dagrun for 01_test_connection_dag to None, run_after=None
+[2026-03-29T13:27:56.414+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/test_soybean_airflow.py took 0.138 seconds
+[2026-03-29T13:28:26.855+0000] {processor.py:161} INFO - Started process (PID=1021) to work on /opt/airflow/dags/test_soybean_airflow.py
+[2026-03-29T13:28:26.858+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/test_soybean_airflow.py for tasks to queue
+[2026-03-29T13:28:26.864+0000] {logging_mixin.py:188} INFO - [2026-03-29T13:28:26.863+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/test_soybean_airflow.py
+[2026-03-29T13:28:26.906+0000] {processor.py:840} INFO - DAG(s) '01_test_connection_dag' retrieved from /opt/airflow/dags/test_soybean_airflow.py
+[2026-03-29T13:28:26.943+0000] {logging_mixin.py:188} INFO - [2026-03-29T13:28:26.942+0000] {dag.py:3036} INFO - Sync 1 DAGs
+[2026-03-29T13:28:26.963+0000] {logging_mixin.py:188} INFO - [2026-03-29T13:28:26.963+0000] {dag.py:3823} INFO - Setting next_dagrun for 01_test_connection_dag to None, run_after=None
+[2026-03-29T13:28:27.003+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/test_soybean_airflow.py took 0.156 seconds
+[2026-03-29T13:28:57.235+0000] {processor.py:161} INFO - Started process (PID=1077) to work on /opt/airflow/dags/test_soybean_airflow.py
+[2026-03-29T13:28:57.237+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/test_soybean_airflow.py for tasks to queue
+[2026-03-29T13:28:57.242+0000] {logging_mixin.py:188} INFO - [2026-03-29T13:28:57.241+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/test_soybean_airflow.py
+[2026-03-29T13:28:57.284+0000] {processor.py:840} INFO - DAG(s) '01_test_connection_dag' retrieved from /opt/airflow/dags/test_soybean_airflow.py
+[2026-03-29T13:28:57.317+0000] {logging_mixin.py:188} INFO - [2026-03-29T13:28:57.316+0000] {dag.py:3036} INFO - Sync 1 DAGs
+[2026-03-29T13:28:57.336+0000] {logging_mixin.py:188} INFO - [2026-03-29T13:28:57.336+0000] {dag.py:3823} INFO - Setting next_dagrun for 01_test_connection_dag to None, run_after=None
+[2026-03-29T13:28:57.380+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/test_soybean_airflow.py took 0.152 seconds
+[2026-03-29T13:29:27.490+0000] {processor.py:161} INFO - Started process (PID=1133) to work on /opt/airflow/dags/test_soybean_airflow.py
+[2026-03-29T13:29:27.493+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/test_soybean_airflow.py for tasks to queue
+[2026-03-29T13:29:27.497+0000] {logging_mixin.py:188} INFO - [2026-03-29T13:29:27.497+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/test_soybean_airflow.py
+[2026-03-29T13:29:27.544+0000] {processor.py:840} INFO - DAG(s) '01_test_connection_dag' retrieved from /opt/airflow/dags/test_soybean_airflow.py
+[2026-03-29T13:29:27.576+0000] {logging_mixin.py:188} INFO - [2026-03-29T13:29:27.575+0000] {dag.py:3036} INFO - Sync 1 DAGs
+[2026-03-29T13:29:27.594+0000] {logging_mixin.py:188} INFO - [2026-03-29T13:29:27.593+0000] {dag.py:3823} INFO - Setting next_dagrun for 01_test_connection_dag to None, run_after=None
+[2026-03-29T13:29:27.630+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/test_soybean_airflow.py took 0.146 seconds
+[2026-03-29T13:29:58.352+0000] {processor.py:161} INFO - Started process (PID=1189) to work on /opt/airflow/dags/test_soybean_airflow.py
+[2026-03-29T13:29:58.354+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/test_soybean_airflow.py for tasks to queue
+[2026-03-29T13:29:58.358+0000] {logging_mixin.py:188} INFO - [2026-03-29T13:29:58.358+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/test_soybean_airflow.py
+[2026-03-29T13:29:58.398+0000] {processor.py:840} INFO - DAG(s) '01_test_connection_dag' retrieved from /opt/airflow/dags/test_soybean_airflow.py
+[2026-03-29T13:29:58.431+0000] {logging_mixin.py:188} INFO - [2026-03-29T13:29:58.430+0000] {dag.py:3036} INFO - Sync 1 DAGs
+[2026-03-29T13:29:58.462+0000] {logging_mixin.py:188} INFO - [2026-03-29T13:29:58.461+0000] {dag.py:3823} INFO - Setting next_dagrun for 01_test_connection_dag to None, run_after=None
+[2026-03-29T13:29:58.505+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/test_soybean_airflow.py took 0.159 seconds
+[2026-03-29T13:30:29.180+0000] {processor.py:161} INFO - Started process (PID=1246) to work on /opt/airflow/dags/test_soybean_airflow.py
+[2026-03-29T13:30:29.182+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/test_soybean_airflow.py for tasks to queue
+[2026-03-29T13:30:29.185+0000] {logging_mixin.py:188} INFO - [2026-03-29T13:30:29.184+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/test_soybean_airflow.py
+[2026-03-29T13:30:29.225+0000] {processor.py:840} INFO - DAG(s) '01_test_connection_dag' retrieved from /opt/airflow/dags/test_soybean_airflow.py
+[2026-03-29T13:30:29.257+0000] {logging_mixin.py:188} INFO - [2026-03-29T13:30:29.257+0000] {dag.py:3036} INFO - Sync 1 DAGs
+[2026-03-29T13:30:29.279+0000] {logging_mixin.py:188} INFO - [2026-03-29T13:30:29.278+0000] {dag.py:3823} INFO - Setting next_dagrun for 01_test_connection_dag to None, run_after=None
+[2026-03-29T13:30:29.330+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/test_soybean_airflow.py took 0.156 seconds
+[2026-03-29T13:31:00.180+0000] {processor.py:161} INFO - Started process (PID=1308) to work on /opt/airflow/dags/test_soybean_airflow.py
+[2026-03-29T13:31:00.182+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/test_soybean_airflow.py for tasks to queue
+[2026-03-29T13:31:00.185+0000] {logging_mixin.py:188} INFO - [2026-03-29T13:31:00.185+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/test_soybean_airflow.py
+[2026-03-29T13:31:00.226+0000] {processor.py:840} INFO - DAG(s) '01_test_connection_dag' retrieved from /opt/airflow/dags/test_soybean_airflow.py
+[2026-03-29T13:31:00.260+0000] {logging_mixin.py:188} INFO - [2026-03-29T13:31:00.260+0000] {dag.py:3036} INFO - Sync 1 DAGs
+[2026-03-29T13:31:00.281+0000] {logging_mixin.py:188} INFO - [2026-03-29T13:31:00.281+0000] {dag.py:3823} INFO - Setting next_dagrun for 01_test_connection_dag to None, run_after=None
+[2026-03-29T13:31:00.327+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/test_soybean_airflow.py took 0.154 seconds
+[2026-03-29T13:31:30.579+0000] {processor.py:161} INFO - Started process (PID=1364) to work on /opt/airflow/dags/test_soybean_airflow.py
+[2026-03-29T13:31:30.581+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/test_soybean_airflow.py for tasks to queue
+[2026-03-29T13:31:30.585+0000] {logging_mixin.py:188} INFO - [2026-03-29T13:31:30.585+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/test_soybean_airflow.py
+[2026-03-29T13:31:30.631+0000] {processor.py:840} INFO - DAG(s) '01_test_connection_dag' retrieved from /opt/airflow/dags/test_soybean_airflow.py
+[2026-03-29T13:31:30.668+0000] {logging_mixin.py:188} INFO - [2026-03-29T13:31:30.667+0000] {dag.py:3036} INFO - Sync 1 DAGs
+[2026-03-29T13:31:30.691+0000] {logging_mixin.py:188} INFO - [2026-03-29T13:31:30.691+0000] {dag.py:3823} INFO - Setting next_dagrun for 01_test_connection_dag to None, run_after=None
+[2026-03-29T13:31:30.736+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/test_soybean_airflow.py took 0.163 seconds
+[2026-03-29T13:32:01.022+0000] {processor.py:161} INFO - Started process (PID=1419) to work on /opt/airflow/dags/test_soybean_airflow.py
+[2026-03-29T13:32:01.024+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/test_soybean_airflow.py for tasks to queue
+[2026-03-29T13:32:01.028+0000] {logging_mixin.py:188} INFO - [2026-03-29T13:32:01.027+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/test_soybean_airflow.py
+[2026-03-29T13:32:01.066+0000] {processor.py:840} INFO - DAG(s) '01_test_connection_dag' retrieved from /opt/airflow/dags/test_soybean_airflow.py
+[2026-03-29T13:32:01.106+0000] {logging_mixin.py:188} INFO - [2026-03-29T13:32:01.105+0000] {dag.py:3036} INFO - Sync 1 DAGs
+[2026-03-29T13:32:01.134+0000] {logging_mixin.py:188} INFO - [2026-03-29T13:32:01.134+0000] {dag.py:3823} INFO - Setting next_dagrun for 01_test_connection_dag to None, run_after=None
+[2026-03-29T13:32:01.175+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/test_soybean_airflow.py took 0.159 seconds
+[2026-03-29T13:32:31.390+0000] {processor.py:161} INFO - Started process (PID=1475) to work on /opt/airflow/dags/test_soybean_airflow.py
+[2026-03-29T13:32:31.392+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/test_soybean_airflow.py for tasks to queue
+[2026-03-29T13:32:31.396+0000] {logging_mixin.py:188} INFO - [2026-03-29T13:32:31.395+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/test_soybean_airflow.py
+[2026-03-29T13:32:31.438+0000] {processor.py:840} INFO - DAG(s) '01_test_connection_dag' retrieved from /opt/airflow/dags/test_soybean_airflow.py
+[2026-03-29T13:32:31.469+0000] {logging_mixin.py:188} INFO - [2026-03-29T13:32:31.469+0000] {dag.py:3036} INFO - Sync 1 DAGs
+[2026-03-29T13:32:31.488+0000] {logging_mixin.py:188} INFO - [2026-03-29T13:32:31.488+0000] {dag.py:3823} INFO - Setting next_dagrun for 01_test_connection_dag to None, run_after=None
+[2026-03-29T13:32:31.534+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/test_soybean_airflow.py took 0.150 seconds
+[2026-03-29T13:33:01.889+0000] {processor.py:161} INFO - Started process (PID=1531) to work on /opt/airflow/dags/test_soybean_airflow.py
+[2026-03-29T13:33:01.891+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/test_soybean_airflow.py for tasks to queue
+[2026-03-29T13:33:01.896+0000] {logging_mixin.py:188} INFO - [2026-03-29T13:33:01.896+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/test_soybean_airflow.py
+[2026-03-29T13:33:01.927+0000] {processor.py:840} INFO - DAG(s) '01_test_connection_dag' retrieved from /opt/airflow/dags/test_soybean_airflow.py
+[2026-03-29T13:33:01.959+0000] {logging_mixin.py:188} INFO - [2026-03-29T13:33:01.959+0000] {dag.py:3036} INFO - Sync 1 DAGs
+[2026-03-29T13:33:01.978+0000] {logging_mixin.py:188} INFO - [2026-03-29T13:33:01.977+0000] {dag.py:3823} INFO - Setting next_dagrun for 01_test_connection_dag to None, run_after=None
+[2026-03-29T13:33:02.011+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/test_soybean_airflow.py took 0.131 seconds
+[2026-03-29T13:33:32.760+0000] {processor.py:161} INFO - Started process (PID=1587) to work on /opt/airflow/dags/test_soybean_airflow.py
+[2026-03-29T13:33:32.761+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/test_soybean_airflow.py for tasks to queue
+[2026-03-29T13:33:32.765+0000] {logging_mixin.py:188} INFO - [2026-03-29T13:33:32.764+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/test_soybean_airflow.py
+[2026-03-29T13:33:32.799+0000] {processor.py:840} INFO - DAG(s) '01_test_connection_dag' retrieved from /opt/airflow/dags/test_soybean_airflow.py
+[2026-03-29T13:33:32.831+0000] {logging_mixin.py:188} INFO - [2026-03-29T13:33:32.831+0000] {dag.py:3036} INFO - Sync 1 DAGs
+[2026-03-29T13:33:32.851+0000] {logging_mixin.py:188} INFO - [2026-03-29T13:33:32.850+0000] {dag.py:3823} INFO - Setting next_dagrun for 01_test_connection_dag to None, run_after=None
+[2026-03-29T13:33:32.884+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/test_soybean_airflow.py took 0.129 seconds
+[2026-03-29T13:34:03.376+0000] {processor.py:161} INFO - Started process (PID=1643) to work on /opt/airflow/dags/test_soybean_airflow.py
+[2026-03-29T13:34:03.379+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/test_soybean_airflow.py for tasks to queue
+[2026-03-29T13:34:03.382+0000] {logging_mixin.py:188} INFO - [2026-03-29T13:34:03.382+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/test_soybean_airflow.py
+[2026-03-29T13:34:03.422+0000] {processor.py:840} INFO - DAG(s) '01_test_connection_dag' retrieved from /opt/airflow/dags/test_soybean_airflow.py
+[2026-03-29T13:34:03.454+0000] {logging_mixin.py:188} INFO - [2026-03-29T13:34:03.454+0000] {dag.py:3036} INFO - Sync 1 DAGs
+[2026-03-29T13:34:03.472+0000] {logging_mixin.py:188} INFO - [2026-03-29T13:34:03.472+0000] {dag.py:3823} INFO - Setting next_dagrun for 01_test_connection_dag to None, run_after=None
+[2026-03-29T13:34:03.510+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/test_soybean_airflow.py took 0.139 seconds
+[2026-03-29T13:34:33.944+0000] {processor.py:161} INFO - Started process (PID=1699) to work on /opt/airflow/dags/test_soybean_airflow.py
+[2026-03-29T13:34:33.948+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/test_soybean_airflow.py for tasks to queue
+[2026-03-29T13:34:33.952+0000] {logging_mixin.py:188} INFO - [2026-03-29T13:34:33.952+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/test_soybean_airflow.py
+[2026-03-29T13:34:33.986+0000] {processor.py:840} INFO - DAG(s) '01_test_connection_dag' retrieved from /opt/airflow/dags/test_soybean_airflow.py
+[2026-03-29T13:34:34.028+0000] {logging_mixin.py:188} INFO - [2026-03-29T13:34:34.028+0000] {dag.py:3036} INFO - Sync 1 DAGs
+[2026-03-29T13:34:34.056+0000] {logging_mixin.py:188} INFO - [2026-03-29T13:34:34.056+0000] {dag.py:3823} INFO - Setting next_dagrun for 01_test_connection_dag to None, run_after=None
+[2026-03-29T13:34:34.095+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/test_soybean_airflow.py took 0.157 seconds
+[2026-03-29T13:35:04.518+0000] {processor.py:161} INFO - Started process (PID=1753) to work on /opt/airflow/dags/test_soybean_airflow.py
+[2026-03-29T13:35:04.520+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/test_soybean_airflow.py for tasks to queue
+[2026-03-29T13:35:04.523+0000] {logging_mixin.py:188} INFO - [2026-03-29T13:35:04.523+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/test_soybean_airflow.py
+[2026-03-29T13:35:04.558+0000] {processor.py:840} INFO - DAG(s) '01_test_connection_dag' retrieved from /opt/airflow/dags/test_soybean_airflow.py
+[2026-03-29T13:35:04.591+0000] {logging_mixin.py:188} INFO - [2026-03-29T13:35:04.590+0000] {dag.py:3036} INFO - Sync 1 DAGs
+[2026-03-29T13:35:04.615+0000] {logging_mixin.py:188} INFO - [2026-03-29T13:35:04.615+0000] {dag.py:3823} INFO - Setting next_dagrun for 01_test_connection_dag to None, run_after=None
+[2026-03-29T13:35:04.651+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/test_soybean_airflow.py took 0.140 seconds
+[2026-03-29T13:35:35.491+0000] {processor.py:161} INFO - Started process (PID=1815) to work on /opt/airflow/dags/test_soybean_airflow.py
+[2026-03-29T13:35:35.493+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/test_soybean_airflow.py for tasks to queue
+[2026-03-29T13:35:35.497+0000] {logging_mixin.py:188} INFO - [2026-03-29T13:35:35.496+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/test_soybean_airflow.py
+[2026-03-29T13:35:35.529+0000] {processor.py:840} INFO - DAG(s) '01_test_connection_dag' retrieved from /opt/airflow/dags/test_soybean_airflow.py
+[2026-03-29T13:35:35.561+0000] {logging_mixin.py:188} INFO - [2026-03-29T13:35:35.561+0000] {dag.py:3036} INFO - Sync 1 DAGs
+[2026-03-29T13:35:35.585+0000] {logging_mixin.py:188} INFO - [2026-03-29T13:35:35.584+0000] {dag.py:3823} INFO - Setting next_dagrun for 01_test_connection_dag to None, run_after=None
+[2026-03-29T13:35:35.620+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/test_soybean_airflow.py took 0.134 seconds
+[2026-03-29T13:36:06.227+0000] {processor.py:161} INFO - Started process (PID=1871) to work on /opt/airflow/dags/test_soybean_airflow.py
+[2026-03-29T13:36:06.230+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/test_soybean_airflow.py for tasks to queue
+[2026-03-29T13:36:06.234+0000] {logging_mixin.py:188} INFO - [2026-03-29T13:36:06.233+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/test_soybean_airflow.py
+[2026-03-29T13:36:06.265+0000] {processor.py:840} INFO - DAG(s) '01_test_connection_dag' retrieved from /opt/airflow/dags/test_soybean_airflow.py
+[2026-03-29T13:36:06.307+0000] {logging_mixin.py:188} INFO - [2026-03-29T13:36:06.307+0000] {dag.py:3036} INFO - Sync 1 DAGs
+[2026-03-29T13:36:06.333+0000] {logging_mixin.py:188} INFO - [2026-03-29T13:36:06.333+0000] {dag.py:3823} INFO - Setting next_dagrun for 01_test_connection_dag to None, run_after=None
+[2026-03-29T13:36:06.374+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/test_soybean_airflow.py took 0.152 seconds
+[2026-03-29T13:36:36.771+0000] {processor.py:161} INFO - Started process (PID=1927) to work on /opt/airflow/dags/test_soybean_airflow.py
+[2026-03-29T13:36:36.773+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/test_soybean_airflow.py for tasks to queue
+[2026-03-29T13:36:36.777+0000] {logging_mixin.py:188} INFO - [2026-03-29T13:36:36.776+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/test_soybean_airflow.py
+[2026-03-29T13:36:36.812+0000] {processor.py:840} INFO - DAG(s) '01_test_connection_dag' retrieved from /opt/airflow/dags/test_soybean_airflow.py
+[2026-03-29T13:36:36.845+0000] {logging_mixin.py:188} INFO - [2026-03-29T13:36:36.845+0000] {dag.py:3036} INFO - Sync 1 DAGs
+[2026-03-29T13:36:36.867+0000] {logging_mixin.py:188} INFO - [2026-03-29T13:36:36.866+0000] {dag.py:3823} INFO - Setting next_dagrun for 01_test_connection_dag to None, run_after=None
+[2026-03-29T13:36:36.900+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/test_soybean_airflow.py took 0.134 seconds
+[2026-03-29T13:37:07.512+0000] {processor.py:161} INFO - Started process (PID=1983) to work on /opt/airflow/dags/test_soybean_airflow.py
+[2026-03-29T13:37:07.516+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/test_soybean_airflow.py for tasks to queue
+[2026-03-29T13:37:07.520+0000] {logging_mixin.py:188} INFO - [2026-03-29T13:37:07.519+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/test_soybean_airflow.py
+[2026-03-29T13:37:07.556+0000] {processor.py:840} INFO - DAG(s) '01_test_connection_dag' retrieved from /opt/airflow/dags/test_soybean_airflow.py
+[2026-03-29T13:37:07.584+0000] {logging_mixin.py:188} INFO - [2026-03-29T13:37:07.584+0000] {dag.py:3036} INFO - Sync 1 DAGs
+[2026-03-29T13:37:07.605+0000] {logging_mixin.py:188} INFO - [2026-03-29T13:37:07.604+0000] {dag.py:3823} INFO - Setting next_dagrun for 01_test_connection_dag to None, run_after=None
+[2026-03-29T13:37:07.638+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/test_soybean_airflow.py took 0.132 seconds
+[2026-03-29T13:37:37.906+0000] {processor.py:161} INFO - Started process (PID=2039) to work on /opt/airflow/dags/test_soybean_airflow.py
+[2026-03-29T13:37:37.908+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/test_soybean_airflow.py for tasks to queue
+[2026-03-29T13:37:37.913+0000] {logging_mixin.py:188} INFO - [2026-03-29T13:37:37.913+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/test_soybean_airflow.py
+[2026-03-29T13:37:37.945+0000] {processor.py:840} INFO - DAG(s) '01_test_connection_dag' retrieved from /opt/airflow/dags/test_soybean_airflow.py
+[2026-03-29T13:37:37.983+0000] {logging_mixin.py:188} INFO - [2026-03-29T13:37:37.982+0000] {dag.py:3036} INFO - Sync 1 DAGs
+[2026-03-29T13:37:38.006+0000] {logging_mixin.py:188} INFO - [2026-03-29T13:37:38.005+0000] {dag.py:3823} INFO - Setting next_dagrun for 01_test_connection_dag to None, run_after=None
+[2026-03-29T13:37:38.066+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/test_soybean_airflow.py took 0.166 seconds
+[2026-03-29T13:38:08.322+0000] {processor.py:161} INFO - Started process (PID=2095) to work on /opt/airflow/dags/test_soybean_airflow.py
+[2026-03-29T13:38:08.324+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/test_soybean_airflow.py for tasks to queue
+[2026-03-29T13:38:08.328+0000] {logging_mixin.py:188} INFO - [2026-03-29T13:38:08.327+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/test_soybean_airflow.py
+[2026-03-29T13:38:08.372+0000] {processor.py:840} INFO - DAG(s) '01_test_connection_dag' retrieved from /opt/airflow/dags/test_soybean_airflow.py
+[2026-03-29T13:38:08.406+0000] {logging_mixin.py:188} INFO - [2026-03-29T13:38:08.406+0000] {dag.py:3036} INFO - Sync 1 DAGs
+[2026-03-29T13:38:08.427+0000] {logging_mixin.py:188} INFO - [2026-03-29T13:38:08.427+0000] {dag.py:3823} INFO - Setting next_dagrun for 01_test_connection_dag to None, run_after=None
+[2026-03-29T13:38:08.469+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/test_soybean_airflow.py took 0.152 seconds
+[2026-03-29T13:38:39.194+0000] {processor.py:161} INFO - Started process (PID=2150) to work on /opt/airflow/dags/test_soybean_airflow.py
+[2026-03-29T13:38:39.196+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/test_soybean_airflow.py for tasks to queue
+[2026-03-29T13:38:39.201+0000] {logging_mixin.py:188} INFO - [2026-03-29T13:38:39.200+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/test_soybean_airflow.py
+[2026-03-29T13:38:39.241+0000] {processor.py:840} INFO - DAG(s) '01_test_connection_dag' retrieved from /opt/airflow/dags/test_soybean_airflow.py
+[2026-03-29T13:38:39.270+0000] {logging_mixin.py:188} INFO - [2026-03-29T13:38:39.269+0000] {dag.py:3036} INFO - Sync 1 DAGs
+[2026-03-29T13:38:39.290+0000] {logging_mixin.py:188} INFO - [2026-03-29T13:38:39.290+0000] {dag.py:3823} INFO - Setting next_dagrun for 01_test_connection_dag to None, run_after=None
+[2026-03-29T13:38:39.333+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/test_soybean_airflow.py took 0.144 seconds
+[2026-03-29T13:39:10.906+0000] {processor.py:161} INFO - Started process (PID=2206) to work on /opt/airflow/dags/test_soybean_airflow.py
+[2026-03-29T13:39:10.908+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/test_soybean_airflow.py for tasks to queue
+[2026-03-29T13:39:10.914+0000] {logging_mixin.py:188} INFO - [2026-03-29T13:39:10.913+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/test_soybean_airflow.py
+[2026-03-29T13:39:11.408+0000] {processor.py:840} INFO - DAG(s) 'soybean_extraction_ingestion' retrieved from /opt/airflow/dags/test_soybean_airflow.py
+[2026-03-29T13:39:11.594+0000] {logging_mixin.py:188} INFO - [2026-03-29T13:39:11.591+0000] {override.py:1769} INFO - Created Permission View: can delete on DAG:soybean_extraction_ingestion
+[2026-03-29T13:39:11.626+0000] {logging_mixin.py:188} INFO - [2026-03-29T13:39:11.625+0000] {override.py:1769} INFO - Created Permission View: can read on DAG:soybean_extraction_ingestion
+[2026-03-29T13:39:11.643+0000] {logging_mixin.py:188} INFO - [2026-03-29T13:39:11.643+0000] {override.py:1769} INFO - Created Permission View: can edit on DAG:soybean_extraction_ingestion
+[2026-03-29T13:39:11.645+0000] {logging_mixin.py:188} INFO - [2026-03-29T13:39:11.645+0000] {dag.py:3036} INFO - Sync 1 DAGs
+[2026-03-29T13:39:11.665+0000] {logging_mixin.py:188} INFO - [2026-03-29T13:39:11.665+0000] {dag.py:3058} INFO - Creating ORM DAG for soybean_extraction_ingestion
+[2026-03-29T13:39:11.684+0000] {logging_mixin.py:188} INFO - [2026-03-29T13:39:11.684+0000] {dag.py:3823} INFO - Setting next_dagrun for soybean_extraction_ingestion to 2026-03-29 00:00:00+00:00, run_after=2026-04-13 00:00:00+00:00
+[2026-03-29T13:39:11.731+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/test_soybean_airflow.py took 0.833 seconds
+[2026-03-29T13:39:33.978+0000] {processor.py:161} INFO - Started process (PID=2263) to work on /opt/airflow/dags/test_soybean_airflow.py
+[2026-03-29T13:39:33.982+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/test_soybean_airflow.py for tasks to queue
+[2026-03-29T13:39:33.987+0000] {logging_mixin.py:188} INFO - [2026-03-29T13:39:33.986+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/test_soybean_airflow.py
+[2026-03-29T13:39:34.533+0000] {processor.py:840} INFO - DAG(s) 'soybean_extraction_ingestion' retrieved from /opt/airflow/dags/test_soybean_airflow.py
+[2026-03-29T13:39:34.560+0000] {logging_mixin.py:188} INFO - [2026-03-29T13:39:34.558+0000] {dag.py:3036} INFO - Sync 1 DAGs
+[2026-03-29T13:39:34.604+0000] {logging_mixin.py:188} INFO - [2026-03-29T13:39:34.604+0000] {dag.py:3823} INFO - Setting next_dagrun for soybean_extraction_ingestion to 2026-03-29 00:00:00+00:00, run_after=2026-04-13 00:00:00+00:00
+[2026-03-29T13:39:34.672+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/test_soybean_airflow.py took 0.704 seconds
+[2026-03-29T13:39:37.846+0000] {processor.py:161} INFO - Started process (PID=2265) to work on /opt/airflow/dags/test_soybean_airflow.py
+[2026-03-29T13:39:37.848+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/test_soybean_airflow.py for tasks to queue
+[2026-03-29T13:39:37.852+0000] {logging_mixin.py:188} INFO - [2026-03-29T13:39:37.852+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/test_soybean_airflow.py
+[2026-03-29T13:39:38.299+0000] {processor.py:840} INFO - DAG(s) 'soybean_extraction_ingestion' retrieved from /opt/airflow/dags/test_soybean_airflow.py
+[2026-03-29T13:39:38.319+0000] {logging_mixin.py:188} INFO - [2026-03-29T13:39:38.318+0000] {dag.py:3036} INFO - Sync 1 DAGs
+[2026-03-29T13:39:38.357+0000] {logging_mixin.py:188} INFO - [2026-03-29T13:39:38.357+0000] {dag.py:3823} INFO - Setting next_dagrun for soybean_extraction_ingestion to 2026-03-29 00:00:00+00:00, run_after=2026-04-13 00:00:00+00:00
+[2026-03-29T13:39:38.403+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/test_soybean_airflow.py took 0.563 seconds
+[2026-03-29T13:39:39.191+0000] {processor.py:161} INFO - Started process (PID=2267) to work on /opt/airflow/dags/test_soybean_airflow.py
+[2026-03-29T13:39:39.193+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/test_soybean_airflow.py for tasks to queue
+[2026-03-29T13:39:39.196+0000] {logging_mixin.py:188} INFO - [2026-03-29T13:39:39.196+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/test_soybean_airflow.py
+[2026-03-29T13:39:39.647+0000] {processor.py:840} INFO - DAG(s) 'soybean_extraction_ingestion' retrieved from /opt/airflow/dags/test_soybean_airflow.py
+[2026-03-29T13:39:39.680+0000] {logging_mixin.py:188} INFO - [2026-03-29T13:39:39.675+0000] {dag.py:3036} INFO - Sync 1 DAGs
+[2026-03-29T13:39:39.718+0000] {logging_mixin.py:188} INFO - [2026-03-29T13:39:39.718+0000] {dag.py:3823} INFO - Setting next_dagrun for soybean_extraction_ingestion to 2026-03-29 00:00:00+00:00, run_after=2026-04-13 00:00:00+00:00
+[2026-03-29T13:39:39.771+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/test_soybean_airflow.py took 0.584 seconds
+[2026-03-29T13:40:10.299+0000] {processor.py:161} INFO - Started process (PID=2324) to work on /opt/airflow/dags/test_soybean_airflow.py
+[2026-03-29T13:40:10.302+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/test_soybean_airflow.py for tasks to queue
+[2026-03-29T13:40:10.303+0000] {logging_mixin.py:188} INFO - [2026-03-29T13:40:10.303+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/test_soybean_airflow.py
+[2026-03-29T13:40:10.721+0000] {processor.py:840} INFO - DAG(s) 'soybean_extraction_ingestion' retrieved from /opt/airflow/dags/test_soybean_airflow.py
+[2026-03-29T13:40:10.754+0000] {logging_mixin.py:188} INFO - [2026-03-29T13:40:10.753+0000] {dag.py:3036} INFO - Sync 1 DAGs
+[2026-03-29T13:40:10.792+0000] {logging_mixin.py:188} INFO - [2026-03-29T13:40:10.792+0000] {dag.py:3823} INFO - Setting next_dagrun for soybean_extraction_ingestion to 2026-03-29 00:00:00+00:00, run_after=2026-04-13 00:00:00+00:00
+[2026-03-29T13:40:10.824+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/test_soybean_airflow.py took 0.530 seconds
+[2026-03-29T13:40:41.452+0000] {processor.py:161} INFO - Started process (PID=2387) to work on /opt/airflow/dags/test_soybean_airflow.py
+[2026-03-29T13:40:41.454+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/test_soybean_airflow.py for tasks to queue
+[2026-03-29T13:40:41.456+0000] {logging_mixin.py:188} INFO - [2026-03-29T13:40:41.455+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/test_soybean_airflow.py
+[2026-03-29T13:40:41.937+0000] {processor.py:840} INFO - DAG(s) 'soybean_extraction_ingestion' retrieved from /opt/airflow/dags/test_soybean_airflow.py
+[2026-03-29T13:40:41.967+0000] {logging_mixin.py:188} INFO - [2026-03-29T13:40:41.967+0000] {dag.py:3036} INFO - Sync 1 DAGs
+[2026-03-29T13:40:42.004+0000] {logging_mixin.py:188} INFO - [2026-03-29T13:40:42.003+0000] {dag.py:3823} INFO - Setting next_dagrun for soybean_extraction_ingestion to 2026-03-29 00:00:00+00:00, run_after=2026-04-13 00:00:00+00:00
+[2026-03-29T13:40:42.037+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/test_soybean_airflow.py took 0.591 seconds
+[2026-03-29T13:41:12.159+0000] {processor.py:161} INFO - Started process (PID=2445) to work on /opt/airflow/dags/test_soybean_airflow.py
+[2026-03-29T13:41:12.161+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/test_soybean_airflow.py for tasks to queue
+[2026-03-29T13:41:12.162+0000] {logging_mixin.py:188} INFO - [2026-03-29T13:41:12.162+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/test_soybean_airflow.py
+[2026-03-29T13:41:12.594+0000] {processor.py:840} INFO - DAG(s) 'soybean_extraction_ingestion' retrieved from /opt/airflow/dags/test_soybean_airflow.py
+[2026-03-29T13:41:12.626+0000] {logging_mixin.py:188} INFO - [2026-03-29T13:41:12.625+0000] {dag.py:3036} INFO - Sync 1 DAGs
+[2026-03-29T13:41:12.660+0000] {logging_mixin.py:188} INFO - [2026-03-29T13:41:12.660+0000] {dag.py:3823} INFO - Setting next_dagrun for soybean_extraction_ingestion to 2026-03-29 00:00:00+00:00, run_after=2026-04-13 00:00:00+00:00
+[2026-03-29T13:41:12.697+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/test_soybean_airflow.py took 0.544 seconds
+[2026-03-29T13:41:43.487+0000] {processor.py:161} INFO - Started process (PID=2502) to work on /opt/airflow/dags/test_soybean_airflow.py
+[2026-03-29T13:41:43.489+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/test_soybean_airflow.py for tasks to queue
+[2026-03-29T13:41:43.492+0000] {logging_mixin.py:188} INFO - [2026-03-29T13:41:43.491+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/test_soybean_airflow.py
+[2026-03-29T13:41:43.948+0000] {processor.py:840} INFO - DAG(s) 'soybean_extraction_ingestion' retrieved from /opt/airflow/dags/test_soybean_airflow.py
+[2026-03-29T13:41:43.978+0000] {logging_mixin.py:188} INFO - [2026-03-29T13:41:43.977+0000] {dag.py:3036} INFO - Sync 1 DAGs
+[2026-03-29T13:41:44.007+0000] {logging_mixin.py:188} INFO - [2026-03-29T13:41:44.007+0000] {dag.py:3823} INFO - Setting next_dagrun for soybean_extraction_ingestion to 2026-03-29 00:00:00+00:00, run_after=2026-04-13 00:00:00+00:00
+[2026-03-29T13:41:44.040+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/test_soybean_airflow.py took 0.560 seconds
+[2026-03-29T13:42:14.294+0000] {processor.py:161} INFO - Started process (PID=2559) to work on /opt/airflow/dags/test_soybean_airflow.py
+[2026-03-29T13:42:14.296+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/test_soybean_airflow.py for tasks to queue
+[2026-03-29T13:42:14.297+0000] {logging_mixin.py:188} INFO - [2026-03-29T13:42:14.297+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/test_soybean_airflow.py
+[2026-03-29T13:42:14.719+0000] {processor.py:840} INFO - DAG(s) 'soybean_extraction_ingestion' retrieved from /opt/airflow/dags/test_soybean_airflow.py
+[2026-03-29T13:42:14.752+0000] {logging_mixin.py:188} INFO - [2026-03-29T13:42:14.752+0000] {dag.py:3036} INFO - Sync 1 DAGs
+[2026-03-29T13:42:14.785+0000] {logging_mixin.py:188} INFO - [2026-03-29T13:42:14.785+0000] {dag.py:3823} INFO - Setting next_dagrun for soybean_extraction_ingestion to 2026-03-29 00:00:00+00:00, run_after=2026-04-13 00:00:00+00:00
+[2026-03-29T13:42:14.829+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/test_soybean_airflow.py took 0.540 seconds
+[2026-03-29T13:42:44.998+0000] {processor.py:161} INFO - Started process (PID=2618) to work on /opt/airflow/dags/test_soybean_airflow.py
+[2026-03-29T13:42:45.000+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/test_soybean_airflow.py for tasks to queue
+[2026-03-29T13:42:45.002+0000] {logging_mixin.py:188} INFO - [2026-03-29T13:42:45.002+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/test_soybean_airflow.py
+[2026-03-29T13:42:45.413+0000] {processor.py:840} INFO - DAG(s) 'soybean_extraction_ingestion' retrieved from /opt/airflow/dags/test_soybean_airflow.py
+[2026-03-29T13:42:45.443+0000] {logging_mixin.py:188} INFO - [2026-03-29T13:42:45.443+0000] {dag.py:3036} INFO - Sync 1 DAGs
+[2026-03-29T13:42:45.478+0000] {logging_mixin.py:188} INFO - [2026-03-29T13:42:45.478+0000] {dag.py:3823} INFO - Setting next_dagrun for soybean_extraction_ingestion to 2026-03-29 00:00:00+00:00, run_after=2026-04-13 00:00:00+00:00
+[2026-03-29T13:42:45.531+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/test_soybean_airflow.py took 0.538 seconds
+[2026-03-29T13:43:15.664+0000] {processor.py:161} INFO - Started process (PID=2677) to work on /opt/airflow/dags/test_soybean_airflow.py
+[2026-03-29T13:43:15.666+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/test_soybean_airflow.py for tasks to queue
+[2026-03-29T13:43:15.668+0000] {logging_mixin.py:188} INFO - [2026-03-29T13:43:15.668+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/test_soybean_airflow.py
+[2026-03-29T13:43:16.157+0000] {processor.py:840} INFO - DAG(s) 'soybean_extraction_ingestion' retrieved from /opt/airflow/dags/test_soybean_airflow.py
+[2026-03-29T13:43:16.194+0000] {logging_mixin.py:188} INFO - [2026-03-29T13:43:16.193+0000] {dag.py:3036} INFO - Sync 1 DAGs
+[2026-03-29T13:43:16.245+0000] {logging_mixin.py:188} INFO - [2026-03-29T13:43:16.244+0000] {dag.py:3823} INFO - Setting next_dagrun for soybean_extraction_ingestion to 2026-03-29 00:00:00+00:00, run_after=2026-04-13 00:00:00+00:00
+[2026-03-29T13:43:16.295+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/test_soybean_airflow.py took 0.636 seconds
+[2026-03-29T13:43:46.417+0000] {processor.py:161} INFO - Started process (PID=2735) to work on /opt/airflow/dags/test_soybean_airflow.py
+[2026-03-29T13:43:46.419+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/test_soybean_airflow.py for tasks to queue
+[2026-03-29T13:43:46.421+0000] {logging_mixin.py:188} INFO - [2026-03-29T13:43:46.421+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/test_soybean_airflow.py
+[2026-03-29T13:43:46.878+0000] {processor.py:840} INFO - DAG(s) 'soybean_extraction_ingestion' retrieved from /opt/airflow/dags/test_soybean_airflow.py
+[2026-03-29T13:43:46.906+0000] {logging_mixin.py:188} INFO - [2026-03-29T13:43:46.906+0000] {dag.py:3036} INFO - Sync 1 DAGs
+[2026-03-29T13:43:46.960+0000] {logging_mixin.py:188} INFO - [2026-03-29T13:43:46.959+0000] {dag.py:3823} INFO - Setting next_dagrun for soybean_extraction_ingestion to 2026-03-29 00:00:00+00:00, run_after=2026-04-13 00:00:00+00:00
+[2026-03-29T13:43:46.993+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/test_soybean_airflow.py took 0.583 seconds
+[2026-03-29T13:44:17.524+0000] {processor.py:161} INFO - Started process (PID=2792) to work on /opt/airflow/dags/test_soybean_airflow.py
+[2026-03-29T13:44:17.525+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/test_soybean_airflow.py for tasks to queue
+[2026-03-29T13:44:17.526+0000] {logging_mixin.py:188} INFO - [2026-03-29T13:44:17.526+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/test_soybean_airflow.py
+[2026-03-29T13:44:17.781+0000] {processor.py:840} INFO - DAG(s) 'soybean_extraction_ingestion' retrieved from /opt/airflow/dags/test_soybean_airflow.py
+[2026-03-29T13:44:17.796+0000] {logging_mixin.py:188} INFO - [2026-03-29T13:44:17.796+0000] {dag.py:3036} INFO - Sync 1 DAGs
+[2026-03-29T13:44:17.813+0000] {logging_mixin.py:188} INFO - [2026-03-29T13:44:17.813+0000] {dag.py:3823} INFO - Setting next_dagrun for soybean_extraction_ingestion to 2026-03-29 00:00:00+00:00, run_after=2026-04-13 00:00:00+00:00
+[2026-03-29T13:44:17.831+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/test_soybean_airflow.py took 0.281 seconds
+[2026-03-29T13:44:48.109+0000] {processor.py:161} INFO - Started process (PID=2849) to work on /opt/airflow/dags/test_soybean_airflow.py
+[2026-03-29T13:44:48.110+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/test_soybean_airflow.py for tasks to queue
+[2026-03-29T13:44:48.111+0000] {logging_mixin.py:188} INFO - [2026-03-29T13:44:48.111+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/test_soybean_airflow.py
+[2026-03-29T13:44:48.357+0000] {processor.py:840} INFO - DAG(s) 'soybean_extraction_ingestion' retrieved from /opt/airflow/dags/test_soybean_airflow.py
+[2026-03-29T13:44:48.375+0000] {logging_mixin.py:188} INFO - [2026-03-29T13:44:48.375+0000] {dag.py:3036} INFO - Sync 1 DAGs
+[2026-03-29T13:44:48.394+0000] {logging_mixin.py:188} INFO - [2026-03-29T13:44:48.394+0000] {dag.py:3823} INFO - Setting next_dagrun for soybean_extraction_ingestion to 2026-03-29 00:00:00+00:00, run_after=2026-04-13 00:00:00+00:00
+[2026-03-29T13:44:48.414+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/test_soybean_airflow.py took 0.308 seconds
+[2026-03-29T13:45:18.469+0000] {processor.py:161} INFO - Started process (PID=2912) to work on /opt/airflow/dags/test_soybean_airflow.py
+[2026-03-29T13:45:18.470+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/test_soybean_airflow.py for tasks to queue
+[2026-03-29T13:45:18.471+0000] {logging_mixin.py:188} INFO - [2026-03-29T13:45:18.471+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/test_soybean_airflow.py
+[2026-03-29T13:45:18.703+0000] {processor.py:840} INFO - DAG(s) 'soybean_extraction_ingestion' retrieved from /opt/airflow/dags/test_soybean_airflow.py
+[2026-03-29T13:45:18.719+0000] {logging_mixin.py:188} INFO - [2026-03-29T13:45:18.719+0000] {dag.py:3036} INFO - Sync 1 DAGs
+[2026-03-29T13:45:18.737+0000] {logging_mixin.py:188} INFO - [2026-03-29T13:45:18.737+0000] {dag.py:3823} INFO - Setting next_dagrun for soybean_extraction_ingestion to 2026-03-29 00:00:00+00:00, run_after=2026-04-13 00:00:00+00:00
+[2026-03-29T13:45:18.757+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/test_soybean_airflow.py took 0.291 seconds
+[2026-03-29T13:45:49.146+0000] {processor.py:161} INFO - Started process (PID=2969) to work on /opt/airflow/dags/test_soybean_airflow.py
+[2026-03-29T13:45:49.147+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/test_soybean_airflow.py for tasks to queue
+[2026-03-29T13:45:49.148+0000] {logging_mixin.py:188} INFO - [2026-03-29T13:45:49.148+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/test_soybean_airflow.py
+[2026-03-29T13:45:49.380+0000] {processor.py:840} INFO - DAG(s) 'soybean_extraction_ingestion' retrieved from /opt/airflow/dags/test_soybean_airflow.py
+[2026-03-29T13:45:49.400+0000] {logging_mixin.py:188} INFO - [2026-03-29T13:45:49.399+0000] {dag.py:3036} INFO - Sync 1 DAGs
+[2026-03-29T13:45:49.419+0000] {logging_mixin.py:188} INFO - [2026-03-29T13:45:49.419+0000] {dag.py:3823} INFO - Setting next_dagrun for soybean_extraction_ingestion to 2026-03-29 00:00:00+00:00, run_after=2026-04-13 00:00:00+00:00
+[2026-03-29T13:45:49.439+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/test_soybean_airflow.py took 0.296 seconds
+[2026-03-29T13:46:19.948+0000] {processor.py:161} INFO - Started process (PID=3026) to work on /opt/airflow/dags/test_soybean_airflow.py
+[2026-03-29T13:46:19.949+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/test_soybean_airflow.py for tasks to queue
+[2026-03-29T13:46:19.950+0000] {logging_mixin.py:188} INFO - [2026-03-29T13:46:19.950+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/test_soybean_airflow.py
+[2026-03-29T13:46:20.211+0000] {processor.py:840} INFO - DAG(s) 'soybean_extraction_ingestion' retrieved from /opt/airflow/dags/test_soybean_airflow.py
+[2026-03-29T13:46:20.229+0000] {logging_mixin.py:188} INFO - [2026-03-29T13:46:20.229+0000] {dag.py:3036} INFO - Sync 1 DAGs
+[2026-03-29T13:46:20.251+0000] {logging_mixin.py:188} INFO - [2026-03-29T13:46:20.251+0000] {dag.py:3823} INFO - Setting next_dagrun for soybean_extraction_ingestion to 2026-03-29 00:00:00+00:00, run_after=2026-04-13 00:00:00+00:00
+[2026-03-29T13:46:20.272+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/test_soybean_airflow.py took 0.327 seconds
+[2026-03-29T13:46:50.545+0000] {processor.py:161} INFO - Started process (PID=3083) to work on /opt/airflow/dags/test_soybean_airflow.py
+[2026-03-29T13:46:50.546+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/test_soybean_airflow.py for tasks to queue
+[2026-03-29T13:46:50.547+0000] {logging_mixin.py:188} INFO - [2026-03-29T13:46:50.547+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/test_soybean_airflow.py
+[2026-03-29T13:46:50.787+0000] {processor.py:840} INFO - DAG(s) 'soybean_extraction_ingestion' retrieved from /opt/airflow/dags/test_soybean_airflow.py
+[2026-03-29T13:46:50.805+0000] {logging_mixin.py:188} INFO - [2026-03-29T13:46:50.805+0000] {dag.py:3036} INFO - Sync 1 DAGs
+[2026-03-29T13:46:50.825+0000] {logging_mixin.py:188} INFO - [2026-03-29T13:46:50.824+0000] {dag.py:3823} INFO - Setting next_dagrun for soybean_extraction_ingestion to 2026-03-29 00:00:00+00:00, run_after=2026-04-13 00:00:00+00:00
+[2026-03-29T13:46:50.845+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/test_soybean_airflow.py took 0.303 seconds
+[2026-03-29T13:47:21.164+0000] {processor.py:161} INFO - Started process (PID=3140) to work on /opt/airflow/dags/test_soybean_airflow.py
+[2026-03-29T13:47:21.165+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/test_soybean_airflow.py for tasks to queue
+[2026-03-29T13:47:21.166+0000] {logging_mixin.py:188} INFO - [2026-03-29T13:47:21.166+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/test_soybean_airflow.py
+[2026-03-29T13:47:21.408+0000] {processor.py:840} INFO - DAG(s) 'soybean_extraction_ingestion' retrieved from /opt/airflow/dags/test_soybean_airflow.py
+[2026-03-29T13:47:21.426+0000] {logging_mixin.py:188} INFO - [2026-03-29T13:47:21.425+0000] {dag.py:3036} INFO - Sync 1 DAGs
+[2026-03-29T13:47:21.445+0000] {logging_mixin.py:188} INFO - [2026-03-29T13:47:21.444+0000] {dag.py:3823} INFO - Setting next_dagrun for soybean_extraction_ingestion to 2026-03-29 00:00:00+00:00, run_after=2026-04-13 00:00:00+00:00
+[2026-03-29T13:47:21.465+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/test_soybean_airflow.py took 0.305 seconds
+[2026-03-29T13:47:52.181+0000] {processor.py:161} INFO - Started process (PID=3197) to work on /opt/airflow/dags/test_soybean_airflow.py
+[2026-03-29T13:47:52.183+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/test_soybean_airflow.py for tasks to queue
+[2026-03-29T13:47:52.184+0000] {logging_mixin.py:188} INFO - [2026-03-29T13:47:52.183+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/test_soybean_airflow.py
+[2026-03-29T13:47:52.413+0000] {processor.py:840} INFO - DAG(s) 'soybean_extraction_ingestion' retrieved from /opt/airflow/dags/test_soybean_airflow.py
+[2026-03-29T13:47:52.430+0000] {logging_mixin.py:188} INFO - [2026-03-29T13:47:52.430+0000] {dag.py:3036} INFO - Sync 1 DAGs
+[2026-03-29T13:47:52.449+0000] {logging_mixin.py:188} INFO - [2026-03-29T13:47:52.448+0000] {dag.py:3823} INFO - Setting next_dagrun for soybean_extraction_ingestion to 2026-03-29 00:00:00+00:00, run_after=2026-04-13 00:00:00+00:00
+[2026-03-29T13:47:52.466+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/test_soybean_airflow.py took 0.288 seconds
+[2026-03-29T13:48:23.276+0000] {processor.py:161} INFO - Started process (PID=3254) to work on /opt/airflow/dags/test_soybean_airflow.py
+[2026-03-29T13:48:23.278+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/test_soybean_airflow.py for tasks to queue
+[2026-03-29T13:48:23.279+0000] {logging_mixin.py:188} INFO - [2026-03-29T13:48:23.278+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/test_soybean_airflow.py
+[2026-03-29T13:48:23.507+0000] {processor.py:840} INFO - DAG(s) 'soybean_extraction_ingestion' retrieved from /opt/airflow/dags/test_soybean_airflow.py
+[2026-03-29T13:48:23.523+0000] {logging_mixin.py:188} INFO - [2026-03-29T13:48:23.523+0000] {dag.py:3036} INFO - Sync 1 DAGs
+[2026-03-29T13:48:23.540+0000] {logging_mixin.py:188} INFO - [2026-03-29T13:48:23.540+0000] {dag.py:3823} INFO - Setting next_dagrun for soybean_extraction_ingestion to 2026-03-29 00:00:00+00:00, run_after=2026-04-13 00:00:00+00:00
+[2026-03-29T13:48:23.561+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/test_soybean_airflow.py took 0.288 seconds
+[2026-03-29T13:48:53.764+0000] {processor.py:161} INFO - Started process (PID=3314) to work on /opt/airflow/dags/test_soybean_airflow.py
+[2026-03-29T13:48:53.766+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/test_soybean_airflow.py for tasks to queue
+[2026-03-29T13:48:53.767+0000] {logging_mixin.py:188} INFO - [2026-03-29T13:48:53.767+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/test_soybean_airflow.py
+[2026-03-29T13:48:54.008+0000] {processor.py:840} INFO - DAG(s) 'soybean_extraction_ingestion' retrieved from /opt/airflow/dags/test_soybean_airflow.py
+[2026-03-29T13:48:54.025+0000] {logging_mixin.py:188} INFO - [2026-03-29T13:48:54.024+0000] {dag.py:3036} INFO - Sync 1 DAGs
+[2026-03-29T13:48:54.043+0000] {logging_mixin.py:188} INFO - [2026-03-29T13:48:54.043+0000] {dag.py:3823} INFO - Setting next_dagrun for soybean_extraction_ingestion to 2026-03-29 00:00:00+00:00, run_after=2026-04-13 00:00:00+00:00
+[2026-03-29T13:48:54.062+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/test_soybean_airflow.py took 0.301 seconds
+[2026-03-29T13:49:24.489+0000] {processor.py:161} INFO - Started process (PID=3368) to work on /opt/airflow/dags/test_soybean_airflow.py
+[2026-03-29T13:49:24.490+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/test_soybean_airflow.py for tasks to queue
+[2026-03-29T13:49:24.492+0000] {logging_mixin.py:188} INFO - [2026-03-29T13:49:24.491+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/test_soybean_airflow.py
+[2026-03-29T13:49:24.735+0000] {processor.py:840} INFO - DAG(s) 'soybean_extraction_ingestion' retrieved from /opt/airflow/dags/test_soybean_airflow.py
+[2026-03-29T13:49:24.756+0000] {logging_mixin.py:188} INFO - [2026-03-29T13:49:24.756+0000] {dag.py:3036} INFO - Sync 1 DAGs
+[2026-03-29T13:49:24.776+0000] {logging_mixin.py:188} INFO - [2026-03-29T13:49:24.776+0000] {dag.py:3823} INFO - Setting next_dagrun for soybean_extraction_ingestion to 2026-03-29 00:00:00+00:00, run_after=2026-04-13 00:00:00+00:00
+[2026-03-29T13:49:24.800+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/test_soybean_airflow.py took 0.314 seconds
+[2026-03-29T13:49:54.866+0000] {processor.py:161} INFO - Started process (PID=3434) to work on /opt/airflow/dags/test_soybean_airflow.py
+[2026-03-29T13:49:54.867+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/test_soybean_airflow.py for tasks to queue
+[2026-03-29T13:49:54.869+0000] {logging_mixin.py:188} INFO - [2026-03-29T13:49:54.868+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/test_soybean_airflow.py
+[2026-03-29T13:49:55.116+0000] {processor.py:840} INFO - DAG(s) 'soybean_extraction_ingestion' retrieved from /opt/airflow/dags/test_soybean_airflow.py
+[2026-03-29T13:49:55.135+0000] {logging_mixin.py:188} INFO - [2026-03-29T13:49:55.135+0000] {dag.py:3036} INFO - Sync 1 DAGs
+[2026-03-29T13:49:55.153+0000] {logging_mixin.py:188} INFO - [2026-03-29T13:49:55.153+0000] {dag.py:3823} INFO - Setting next_dagrun for soybean_extraction_ingestion to 2026-03-29 00:00:00+00:00, run_after=2026-04-13 00:00:00+00:00
+[2026-03-29T13:49:55.170+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/test_soybean_airflow.py took 0.308 seconds
+[2026-03-29T13:50:25.534+0000] {processor.py:161} INFO - Started process (PID=3488) to work on /opt/airflow/dags/test_soybean_airflow.py
+[2026-03-29T13:50:25.535+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/test_soybean_airflow.py for tasks to queue
+[2026-03-29T13:50:25.536+0000] {logging_mixin.py:188} INFO - [2026-03-29T13:50:25.536+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/test_soybean_airflow.py
+[2026-03-29T13:50:25.766+0000] {processor.py:840} INFO - DAG(s) 'soybean_extraction_ingestion' retrieved from /opt/airflow/dags/test_soybean_airflow.py
+[2026-03-29T13:50:25.783+0000] {logging_mixin.py:188} INFO - [2026-03-29T13:50:25.782+0000] {dag.py:3036} INFO - Sync 1 DAGs
+[2026-03-29T13:50:25.800+0000] {logging_mixin.py:188} INFO - [2026-03-29T13:50:25.800+0000] {dag.py:3823} INFO - Setting next_dagrun for soybean_extraction_ingestion to 2026-03-29 00:00:00+00:00, run_after=2026-04-13 00:00:00+00:00
+[2026-03-29T13:50:25.818+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/test_soybean_airflow.py took 0.288 seconds
+[2026-03-29T13:50:56.372+0000] {processor.py:161} INFO - Started process (PID=3545) to work on /opt/airflow/dags/test_soybean_airflow.py
+[2026-03-29T13:50:56.373+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/test_soybean_airflow.py for tasks to queue
+[2026-03-29T13:50:56.374+0000] {logging_mixin.py:188} INFO - [2026-03-29T13:50:56.374+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/test_soybean_airflow.py
+[2026-03-29T13:50:56.607+0000] {processor.py:840} INFO - DAG(s) 'soybean_extraction_ingestion' retrieved from /opt/airflow/dags/test_soybean_airflow.py
+[2026-03-29T13:50:56.624+0000] {logging_mixin.py:188} INFO - [2026-03-29T13:50:56.624+0000] {dag.py:3036} INFO - Sync 1 DAGs
+[2026-03-29T13:50:56.642+0000] {logging_mixin.py:188} INFO - [2026-03-29T13:50:56.642+0000] {dag.py:3823} INFO - Setting next_dagrun for soybean_extraction_ingestion to 2026-03-29 00:00:00+00:00, run_after=2026-04-13 00:00:00+00:00
+[2026-03-29T13:50:56.661+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/test_soybean_airflow.py took 0.292 seconds
+[2026-03-29T13:51:27.302+0000] {processor.py:161} INFO - Started process (PID=3602) to work on /opt/airflow/dags/test_soybean_airflow.py
+[2026-03-29T13:51:27.303+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/test_soybean_airflow.py for tasks to queue
+[2026-03-29T13:51:27.304+0000] {logging_mixin.py:188} INFO - [2026-03-29T13:51:27.304+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/test_soybean_airflow.py
+[2026-03-29T13:51:27.535+0000] {processor.py:840} INFO - DAG(s) 'soybean_extraction_ingestion' retrieved from /opt/airflow/dags/test_soybean_airflow.py
+[2026-03-29T13:51:27.552+0000] {logging_mixin.py:188} INFO - [2026-03-29T13:51:27.552+0000] {dag.py:3036} INFO - Sync 1 DAGs
+[2026-03-29T13:51:27.570+0000] {logging_mixin.py:188} INFO - [2026-03-29T13:51:27.570+0000] {dag.py:3823} INFO - Setting next_dagrun for soybean_extraction_ingestion to 2026-03-29 00:00:00+00:00, run_after=2026-04-13 00:00:00+00:00
+[2026-03-29T13:51:27.592+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/test_soybean_airflow.py took 0.293 seconds
+[2026-03-29T13:51:58.028+0000] {processor.py:161} INFO - Started process (PID=3659) to work on /opt/airflow/dags/test_soybean_airflow.py
+[2026-03-29T13:51:58.029+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/test_soybean_airflow.py for tasks to queue
+[2026-03-29T13:51:58.030+0000] {logging_mixin.py:188} INFO - [2026-03-29T13:51:58.030+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/test_soybean_airflow.py
+[2026-03-29T13:51:58.266+0000] {processor.py:840} INFO - DAG(s) 'soybean_extraction_ingestion' retrieved from /opt/airflow/dags/test_soybean_airflow.py
+[2026-03-29T13:51:58.283+0000] {logging_mixin.py:188} INFO - [2026-03-29T13:51:58.283+0000] {dag.py:3036} INFO - Sync 1 DAGs
+[2026-03-29T13:51:58.304+0000] {logging_mixin.py:188} INFO - [2026-03-29T13:51:58.304+0000] {dag.py:3823} INFO - Setting next_dagrun for soybean_extraction_ingestion to 2026-03-29 00:00:00+00:00, run_after=2026-04-13 00:00:00+00:00
+[2026-03-29T13:51:58.324+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/test_soybean_airflow.py took 0.298 seconds
+[2026-03-29T13:52:28.480+0000] {processor.py:161} INFO - Started process (PID=3716) to work on /opt/airflow/dags/test_soybean_airflow.py
+[2026-03-29T13:52:28.482+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/test_soybean_airflow.py for tasks to queue
+[2026-03-29T13:52:28.483+0000] {logging_mixin.py:188} INFO - [2026-03-29T13:52:28.482+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/test_soybean_airflow.py
+[2026-03-29T13:52:28.732+0000] {processor.py:840} INFO - DAG(s) 'soybean_extraction_ingestion' retrieved from /opt/airflow/dags/test_soybean_airflow.py
+[2026-03-29T13:52:28.749+0000] {logging_mixin.py:188} INFO - [2026-03-29T13:52:28.748+0000] {dag.py:3036} INFO - Sync 1 DAGs
+[2026-03-29T13:52:28.768+0000] {logging_mixin.py:188} INFO - [2026-03-29T13:52:28.768+0000] {dag.py:3823} INFO - Setting next_dagrun for soybean_extraction_ingestion to 2026-03-29 00:00:00+00:00, run_after=2026-04-13 00:00:00+00:00
+[2026-03-29T13:52:28.787+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/test_soybean_airflow.py took 0.310 seconds
+[2026-03-29T13:52:59.425+0000] {processor.py:161} INFO - Started process (PID=3773) to work on /opt/airflow/dags/test_soybean_airflow.py
+[2026-03-29T13:52:59.426+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/test_soybean_airflow.py for tasks to queue
+[2026-03-29T13:52:59.427+0000] {logging_mixin.py:188} INFO - [2026-03-29T13:52:59.427+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/test_soybean_airflow.py
+[2026-03-29T13:52:59.675+0000] {processor.py:840} INFO - DAG(s) 'soybean_extraction_ingestion' retrieved from /opt/airflow/dags/test_soybean_airflow.py
+[2026-03-29T13:52:59.694+0000] {logging_mixin.py:188} INFO - [2026-03-29T13:52:59.693+0000] {dag.py:3036} INFO - Sync 1 DAGs
+[2026-03-29T13:52:59.713+0000] {logging_mixin.py:188} INFO - [2026-03-29T13:52:59.712+0000] {dag.py:3823} INFO - Setting next_dagrun for soybean_extraction_ingestion to 2026-03-29 00:00:00+00:00, run_after=2026-04-13 00:00:00+00:00
+[2026-03-29T13:52:59.732+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/test_soybean_airflow.py took 0.311 seconds
+[2026-03-29T13:53:30.007+0000] {processor.py:161} INFO - Started process (PID=3830) to work on /opt/airflow/dags/test_soybean_airflow.py
+[2026-03-29T13:53:30.008+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/test_soybean_airflow.py for tasks to queue
+[2026-03-29T13:53:30.010+0000] {logging_mixin.py:188} INFO - [2026-03-29T13:53:30.009+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/test_soybean_airflow.py
+[2026-03-29T13:53:30.246+0000] {processor.py:840} INFO - DAG(s) 'soybean_extraction_ingestion' retrieved from /opt/airflow/dags/test_soybean_airflow.py
+[2026-03-29T13:53:30.264+0000] {logging_mixin.py:188} INFO - [2026-03-29T13:53:30.263+0000] {dag.py:3036} INFO - Sync 1 DAGs
+[2026-03-29T13:53:30.283+0000] {logging_mixin.py:188} INFO - [2026-03-29T13:53:30.283+0000] {dag.py:3823} INFO - Setting next_dagrun for soybean_extraction_ingestion to 2026-03-29 00:00:00+00:00, run_after=2026-04-13 00:00:00+00:00
+[2026-03-29T13:53:30.305+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/test_soybean_airflow.py took 0.300 seconds
+[2026-03-29T13:54:00.405+0000] {processor.py:161} INFO - Started process (PID=3890) to work on /opt/airflow/dags/test_soybean_airflow.py
+[2026-03-29T13:54:00.407+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/test_soybean_airflow.py for tasks to queue
+[2026-03-29T13:54:00.408+0000] {logging_mixin.py:188} INFO - [2026-03-29T13:54:00.407+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/test_soybean_airflow.py
+[2026-03-29T13:54:00.644+0000] {processor.py:840} INFO - DAG(s) 'soybean_extraction_ingestion' retrieved from /opt/airflow/dags/test_soybean_airflow.py
+[2026-03-29T13:54:00.662+0000] {logging_mixin.py:188} INFO - [2026-03-29T13:54:00.662+0000] {dag.py:3036} INFO - Sync 1 DAGs
+[2026-03-29T13:54:00.680+0000] {logging_mixin.py:188} INFO - [2026-03-29T13:54:00.680+0000] {dag.py:3823} INFO - Setting next_dagrun for soybean_extraction_ingestion to 2026-03-29 00:00:00+00:00, run_after=2026-04-13 00:00:00+00:00
+[2026-03-29T13:54:00.699+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/test_soybean_airflow.py took 0.297 seconds
+[2026-03-29T13:54:31.568+0000] {processor.py:161} INFO - Started process (PID=3947) to work on /opt/airflow/dags/test_soybean_airflow.py
+[2026-03-29T13:54:31.570+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/test_soybean_airflow.py for tasks to queue
+[2026-03-29T13:54:31.571+0000] {logging_mixin.py:188} INFO - [2026-03-29T13:54:31.570+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/test_soybean_airflow.py
+[2026-03-29T13:54:31.823+0000] {processor.py:840} INFO - DAG(s) 'soybean_extraction_ingestion' retrieved from /opt/airflow/dags/test_soybean_airflow.py
+[2026-03-29T13:54:31.842+0000] {logging_mixin.py:188} INFO - [2026-03-29T13:54:31.842+0000] {dag.py:3036} INFO - Sync 1 DAGs
+[2026-03-29T13:54:31.864+0000] {logging_mixin.py:188} INFO - [2026-03-29T13:54:31.864+0000] {dag.py:3823} INFO - Setting next_dagrun for soybean_extraction_ingestion to 2026-03-29 00:00:00+00:00, run_after=2026-04-13 00:00:00+00:00
+[2026-03-29T13:54:31.887+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/test_soybean_airflow.py took 0.323 seconds
+[2026-03-29T13:55:02.438+0000] {processor.py:161} INFO - Started process (PID=4010) to work on /opt/airflow/dags/test_soybean_airflow.py
+[2026-03-29T13:55:02.439+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/test_soybean_airflow.py for tasks to queue
+[2026-03-29T13:55:02.440+0000] {logging_mixin.py:188} INFO - [2026-03-29T13:55:02.440+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/test_soybean_airflow.py
+[2026-03-29T13:55:02.678+0000] {processor.py:840} INFO - DAG(s) 'soybean_extraction_ingestion' retrieved from /opt/airflow/dags/test_soybean_airflow.py
+[2026-03-29T13:55:02.695+0000] {logging_mixin.py:188} INFO - [2026-03-29T13:55:02.694+0000] {dag.py:3036} INFO - Sync 1 DAGs
+[2026-03-29T13:55:02.713+0000] {logging_mixin.py:188} INFO - [2026-03-29T13:55:02.712+0000] {dag.py:3823} INFO - Setting next_dagrun for soybean_extraction_ingestion to 2026-03-29 00:00:00+00:00, run_after=2026-04-13 00:00:00+00:00
+[2026-03-29T13:55:02.735+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/test_soybean_airflow.py took 0.301 seconds
+[2026-03-29T13:55:33.035+0000] {processor.py:161} INFO - Started process (PID=4067) to work on /opt/airflow/dags/test_soybean_airflow.py
+[2026-03-29T13:55:33.037+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/test_soybean_airflow.py for tasks to queue
+[2026-03-29T13:55:33.038+0000] {logging_mixin.py:188} INFO - [2026-03-29T13:55:33.038+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/test_soybean_airflow.py
+[2026-03-29T13:55:33.286+0000] {processor.py:840} INFO - DAG(s) 'soybean_extraction_ingestion' retrieved from /opt/airflow/dags/test_soybean_airflow.py
+[2026-03-29T13:55:33.303+0000] {logging_mixin.py:188} INFO - [2026-03-29T13:55:33.303+0000] {dag.py:3036} INFO - Sync 1 DAGs
+[2026-03-29T13:55:33.323+0000] {logging_mixin.py:188} INFO - [2026-03-29T13:55:33.323+0000] {dag.py:3823} INFO - Setting next_dagrun for soybean_extraction_ingestion to 2026-03-29 00:00:00+00:00, run_after=2026-04-13 00:00:00+00:00
+[2026-03-29T13:55:33.342+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/test_soybean_airflow.py took 0.310 seconds
+[2026-03-29T13:56:03.532+0000] {processor.py:161} INFO - Started process (PID=4124) to work on /opt/airflow/dags/test_soybean_airflow.py
+[2026-03-29T13:56:03.533+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/test_soybean_airflow.py for tasks to queue
+[2026-03-29T13:56:03.535+0000] {logging_mixin.py:188} INFO - [2026-03-29T13:56:03.534+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/test_soybean_airflow.py
+[2026-03-29T13:56:03.763+0000] {processor.py:840} INFO - DAG(s) 'soybean_extraction_ingestion' retrieved from /opt/airflow/dags/test_soybean_airflow.py
+[2026-03-29T13:56:03.781+0000] {logging_mixin.py:188} INFO - [2026-03-29T13:56:03.780+0000] {dag.py:3036} INFO - Sync 1 DAGs
+[2026-03-29T13:56:03.802+0000] {logging_mixin.py:188} INFO - [2026-03-29T13:56:03.802+0000] {dag.py:3823} INFO - Setting next_dagrun for soybean_extraction_ingestion to 2026-03-29 00:00:00+00:00, run_after=2026-04-13 00:00:00+00:00
+[2026-03-29T13:56:03.827+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/test_soybean_airflow.py took 0.297 seconds
+[2026-03-29T13:56:34.146+0000] {processor.py:161} INFO - Started process (PID=4181) to work on /opt/airflow/dags/test_soybean_airflow.py
+[2026-03-29T13:56:34.147+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/test_soybean_airflow.py for tasks to queue
+[2026-03-29T13:56:34.148+0000] {logging_mixin.py:188} INFO - [2026-03-29T13:56:34.147+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/test_soybean_airflow.py
+[2026-03-29T13:56:34.398+0000] {processor.py:840} INFO - DAG(s) 'soybean_extraction_ingestion' retrieved from /opt/airflow/dags/test_soybean_airflow.py
+[2026-03-29T13:56:34.423+0000] {logging_mixin.py:188} INFO - [2026-03-29T13:56:34.422+0000] {dag.py:3036} INFO - Sync 1 DAGs
+[2026-03-29T13:56:34.447+0000] {logging_mixin.py:188} INFO - [2026-03-29T13:56:34.447+0000] {dag.py:3823} INFO - Setting next_dagrun for soybean_extraction_ingestion to 2026-03-29 00:00:00+00:00, run_after=2026-04-13 00:00:00+00:00
+[2026-03-29T13:56:34.468+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/test_soybean_airflow.py took 0.325 seconds
+[2026-03-29T13:57:04.729+0000] {processor.py:161} INFO - Started process (PID=4238) to work on /opt/airflow/dags/test_soybean_airflow.py
+[2026-03-29T13:57:04.731+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/test_soybean_airflow.py for tasks to queue
+[2026-03-29T13:57:04.732+0000] {logging_mixin.py:188} INFO - [2026-03-29T13:57:04.732+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/test_soybean_airflow.py
+[2026-03-29T13:57:04.988+0000] {processor.py:840} INFO - DAG(s) 'soybean_extraction_ingestion' retrieved from /opt/airflow/dags/test_soybean_airflow.py
+[2026-03-29T13:57:05.011+0000] {logging_mixin.py:188} INFO - [2026-03-29T13:57:05.010+0000] {dag.py:3036} INFO - Sync 1 DAGs
+[2026-03-29T13:57:05.082+0000] {logging_mixin.py:188} INFO - [2026-03-29T13:57:05.082+0000] {dag.py:3823} INFO - Setting next_dagrun for soybean_extraction_ingestion to 2026-03-29 00:00:00+00:00, run_after=2026-04-13 00:00:00+00:00
+[2026-03-29T13:57:05.111+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/test_soybean_airflow.py took 0.386 seconds
+[2026-03-29T13:57:35.246+0000] {processor.py:161} INFO - Started process (PID=4298) to work on /opt/airflow/dags/test_soybean_airflow.py
+[2026-03-29T13:57:35.248+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/test_soybean_airflow.py for tasks to queue
+[2026-03-29T13:57:35.249+0000] {logging_mixin.py:188} INFO - [2026-03-29T13:57:35.249+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/test_soybean_airflow.py
+[2026-03-29T13:57:35.480+0000] {processor.py:840} INFO - DAG(s) 'soybean_extraction_ingestion' retrieved from /opt/airflow/dags/test_soybean_airflow.py
+[2026-03-29T13:57:35.501+0000] {logging_mixin.py:188} INFO - [2026-03-29T13:57:35.501+0000] {dag.py:3036} INFO - Sync 1 DAGs
+[2026-03-29T13:57:35.524+0000] {logging_mixin.py:188} INFO - [2026-03-29T13:57:35.524+0000] {dag.py:3823} INFO - Setting next_dagrun for soybean_extraction_ingestion to 2026-03-29 00:00:00+00:00, run_after=2026-04-13 00:00:00+00:00
+[2026-03-29T13:57:35.551+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/test_soybean_airflow.py took 0.308 seconds
+[2026-03-29T13:58:06.377+0000] {processor.py:161} INFO - Started process (PID=4355) to work on /opt/airflow/dags/test_soybean_airflow.py
+[2026-03-29T13:58:06.379+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/test_soybean_airflow.py for tasks to queue
+[2026-03-29T13:58:06.380+0000] {logging_mixin.py:188} INFO - [2026-03-29T13:58:06.379+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/test_soybean_airflow.py
+[2026-03-29T13:58:06.635+0000] {processor.py:840} INFO - DAG(s) 'soybean_extraction_ingestion' retrieved from /opt/airflow/dags/test_soybean_airflow.py
+[2026-03-29T13:58:06.665+0000] {logging_mixin.py:188} INFO - [2026-03-29T13:58:06.664+0000] {dag.py:3036} INFO - Sync 1 DAGs
+[2026-03-29T13:58:06.687+0000] {logging_mixin.py:188} INFO - [2026-03-29T13:58:06.686+0000] {dag.py:3823} INFO - Setting next_dagrun for soybean_extraction_ingestion to 2026-03-29 00:00:00+00:00, run_after=2026-04-13 00:00:00+00:00
+[2026-03-29T13:58:06.709+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/test_soybean_airflow.py took 0.335 seconds
+[2026-03-29T13:58:37.324+0000] {processor.py:161} INFO - Started process (PID=4413) to work on /opt/airflow/dags/test_soybean_airflow.py
+[2026-03-29T13:58:37.325+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/test_soybean_airflow.py for tasks to queue
+[2026-03-29T13:58:37.326+0000] {logging_mixin.py:188} INFO - [2026-03-29T13:58:37.326+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/test_soybean_airflow.py
+[2026-03-29T13:58:37.563+0000] {processor.py:840} INFO - DAG(s) 'soybean_extraction_ingestion' retrieved from /opt/airflow/dags/test_soybean_airflow.py
+[2026-03-29T13:58:37.579+0000] {logging_mixin.py:188} INFO - [2026-03-29T13:58:37.579+0000] {dag.py:3036} INFO - Sync 1 DAGs
+[2026-03-29T13:58:37.597+0000] {logging_mixin.py:188} INFO - [2026-03-29T13:58:37.597+0000] {dag.py:3823} INFO - Setting next_dagrun for soybean_extraction_ingestion to 2026-03-29 00:00:00+00:00, run_after=2026-04-13 00:00:00+00:00
+[2026-03-29T13:58:37.615+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/test_soybean_airflow.py took 0.294 seconds
+[2026-03-29T13:59:07.691+0000] {processor.py:161} INFO - Started process (PID=4470) to work on /opt/airflow/dags/test_soybean_airflow.py
+[2026-03-29T13:59:07.692+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/test_soybean_airflow.py for tasks to queue
+[2026-03-29T13:59:07.693+0000] {logging_mixin.py:188} INFO - [2026-03-29T13:59:07.693+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/test_soybean_airflow.py
+[2026-03-29T13:59:07.930+0000] {processor.py:840} INFO - DAG(s) 'soybean_extraction_ingestion' retrieved from /opt/airflow/dags/test_soybean_airflow.py
+[2026-03-29T13:59:07.948+0000] {logging_mixin.py:188} INFO - [2026-03-29T13:59:07.947+0000] {dag.py:3036} INFO - Sync 1 DAGs
+[2026-03-29T13:59:07.967+0000] {logging_mixin.py:188} INFO - [2026-03-29T13:59:07.966+0000] {dag.py:3823} INFO - Setting next_dagrun for soybean_extraction_ingestion to 2026-03-29 00:00:00+00:00, run_after=2026-04-13 00:00:00+00:00
+[2026-03-29T13:59:07.989+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/test_soybean_airflow.py took 0.301 seconds
+[2026-03-29T13:59:38.561+0000] {processor.py:161} INFO - Started process (PID=4533) to work on /opt/airflow/dags/test_soybean_airflow.py
+[2026-03-29T13:59:38.563+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/test_soybean_airflow.py for tasks to queue
+[2026-03-29T13:59:38.564+0000] {logging_mixin.py:188} INFO - [2026-03-29T13:59:38.564+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/test_soybean_airflow.py
+[2026-03-29T13:59:38.797+0000] {processor.py:840} INFO - DAG(s) 'soybean_extraction_ingestion' retrieved from /opt/airflow/dags/test_soybean_airflow.py
+[2026-03-29T13:59:38.816+0000] {logging_mixin.py:188} INFO - [2026-03-29T13:59:38.816+0000] {dag.py:3036} INFO - Sync 1 DAGs
+[2026-03-29T13:59:38.834+0000] {logging_mixin.py:188} INFO - [2026-03-29T13:59:38.834+0000] {dag.py:3823} INFO - Setting next_dagrun for soybean_extraction_ingestion to 2026-03-29 00:00:00+00:00, run_after=2026-04-13 00:00:00+00:00
+[2026-03-29T13:59:38.855+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/test_soybean_airflow.py took 0.296 seconds
+[2026-03-29T14:01:25.857+0000] {processor.py:161} INFO - Started process (PID=54) to work on /opt/airflow/dags/test_soybean_airflow.py
+[2026-03-29T14:01:25.862+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/test_soybean_airflow.py for tasks to queue
+[2026-03-29T14:01:25.877+0000] {logging_mixin.py:188} INFO - [2026-03-29T14:01:25.876+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/test_soybean_airflow.py
+[2026-03-29T14:01:26.855+0000] {processor.py:840} INFO - DAG(s) 'soybean_extraction_ingestion' retrieved from /opt/airflow/dags/test_soybean_airflow.py
+[2026-03-29T14:01:27.063+0000] {logging_mixin.py:188} INFO - [2026-03-29T14:01:27.062+0000] {dag.py:3036} INFO - Sync 1 DAGs
+[2026-03-29T14:01:27.095+0000] {logging_mixin.py:188} INFO - [2026-03-29T14:01:27.095+0000] {dag.py:3823} INFO - Setting next_dagrun for soybean_extraction_ingestion to 2026-03-29 00:00:00+00:00, run_after=2026-04-13 00:00:00+00:00
+[2026-03-29T14:01:27.132+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/test_soybean_airflow.py took 1.305 seconds
+[2026-03-29T14:01:57.534+0000] {processor.py:161} INFO - Started process (PID=119) to work on /opt/airflow/dags/test_soybean_airflow.py
+[2026-03-29T14:01:57.535+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/test_soybean_airflow.py for tasks to queue
+[2026-03-29T14:01:57.537+0000] {logging_mixin.py:188} INFO - [2026-03-29T14:01:57.537+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/test_soybean_airflow.py
+[2026-03-29T14:01:58.095+0000] {processor.py:840} INFO - DAG(s) 'soybean_extraction_ingestion' retrieved from /opt/airflow/dags/test_soybean_airflow.py
+[2026-03-29T14:01:58.113+0000] {logging_mixin.py:188} INFO - [2026-03-29T14:01:58.112+0000] {dag.py:3036} INFO - Sync 1 DAGs
+[2026-03-29T14:01:58.134+0000] {logging_mixin.py:188} INFO - [2026-03-29T14:01:58.134+0000] {dag.py:3823} INFO - Setting next_dagrun for soybean_extraction_ingestion to 2026-03-29 00:00:00+00:00, run_after=2026-04-13 00:00:00+00:00
+[2026-03-29T14:01:58.162+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/test_soybean_airflow.py took 0.631 seconds

@@ -1,0 +1,24 @@
+# AWS Credentials and Secrets
+.env
+aws_credentials
+*.pem
+secrets.json
+
+# Local Python Environment
+venv/
+__pycache__/
+*.pyc
+
+# Local Data (Don't upload 16 years of CSVs to GitHub!)
+data/
+raw_data/
+*.csv
+*.parquet
+*.json
+
+# Operating System files
+.DS_Store
+Thumbs.db
+
+# Docker
+.docker/
